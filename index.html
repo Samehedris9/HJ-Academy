@@ -1,0 +1,4665 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HJ Academy — أكاديمية البرمجة وعلوم الكمبيوتر</title>
+    <meta
+      name="description"
+      content="اكتشف عالم الكمبيوتر والبرمجة مع HJ Academy بقيادة الأستاذ سامح إدريس! دروس تفاعلية، مشاريع ممتعة، وكورسات عملية للطلاب من الصف الأول الإعدادي حتى الثالث الثانوي."
+    />
+    <meta property="og:title" content="HJ Academy — أكاديمية البرمجة وعلوم الكمبيوتر" />
+    <meta
+      property="og:description"
+      content="اكتشف عالم الكمبيوتر والبرمجة مع HJ Academy بقيادة الأستاذ سامح إدريس! دروس تفاعلية، مشاريع ممتعة، وكورسات عملية للطلاب من الصف الأول الإعدادي حتى الثالث الثانوي."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preload" href="/fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/grandstander-900-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter-500-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/media/hero-plate.jpg" as="image" />
+    <style>
+      @font-face {
+        font-family: "Cairo";
+        font-style: normal;
+        font-weight: 400 900;
+        font-display: swap;
+        src: url("/fonts/cairo-arabic.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "Grandstander";
+        font-style: normal;
+        font-weight: 900;
+        font-display: swap;
+        src: url("/fonts/grandstander-900-latin.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/fonts/inter-400-latin.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "Inter";
+        font-style: normal;
+        font-weight: 500;
+        font-display: swap;
+        src: url("/fonts/inter-500-latin.woff2") format("woff2");
+      }
+
+      :root {
+        --u: calc(100vw / 1440);
+        --yellow: #ffd95a;
+        --mint: #9be7c4;
+        --purple: #bca7f5;
+        --green-text: #397b59;
+        --green-deep: #24573d;
+        --white: #ffffff;
+        --nav-bg: rgba(173, 196, 174, 0.45);
+        --secondary-bg: rgba(204, 218, 173, 0.6);
+        --headline-shadow: 0 calc(4 * var(--u)) calc(18 * var(--u)) rgba(28, 70, 120, 0.28);
+        --soft-shadow: 0 calc(10 * var(--u)) calc(28 * var(--u)) rgba(18, 52, 34, 0.24);
+        --ease-hover: cubic-bezier(0.22, 1, 0.36, 1);
+      }
+
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        background-color: #1f5f9e;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        overflow-x: hidden;
+        font-family: "Cairo", "Inter", system-ui, -apple-system, sans-serif;
+        color: var(--white);
+        background-color: #1f5f9e;
+        -webkit-font-smoothing: antialiased;
+        text-rendering: optimizeLegibility;
+      }
+
+      html[lang="en"] body {
+        font-family: "Inter", "Cairo", system-ui, -apple-system, sans-serif;
+      }
+
+      html[lang="ar"] .hero-kicker,
+      html[lang="ar"] .hero-headline,
+      html[lang="ar"] .paths-title,
+      html[lang="ar"] .card-label,
+      html[lang="ar"] .section-title,
+      html[lang="ar"] .about-stat-title,
+      html[lang="ar"] .grade-title,
+      html[lang="ar"] .course-title,
+      html[lang="ar"] .modal-title,
+      html[lang="ar"] .team-name {
+        font-family: "Cairo", "Grandstander", system-ui, sans-serif;
+      }
+
+      html[lang="ar"] .hero-headline {
+        font-size: calc(108 * var(--u));
+        line-height: calc(122 * var(--u));
+        letter-spacing: 0;
+        top: calc(250 * var(--u));
+      }
+
+      html[lang="ar"] .hero-kicker {
+        font-size: calc(34 * var(--u));
+        letter-spacing: 0;
+        top: calc(194 * var(--u));
+      }
+
+      html[lang="ar"] .hero-subline {
+        font-size: calc(22 * var(--u));
+        line-height: calc(30 * var(--u));
+      }
+
+      html[lang="ar"] .nav-pill {
+        direction: rtl;
+      }
+
+      html[lang="ar"] .hero-copy,
+      html[lang="ar"] .card-label,
+      html[lang="ar"] .paths-title,
+      html[lang="ar"] .paths-link {
+        direction: rtl;
+      }
+
+      html[lang="ar"] .card-label {
+        text-align: left;
+        font-size: calc(18.5 * var(--u));
+        line-height: 1.32;
+        bottom: calc(17 * var(--u));
+      }
+
+      html[lang="ar"] .section-eyebrow {
+        letter-spacing: 0;
+        text-transform: none;
+        font-size: 15px;
+      }
+
+      html[lang="ar"] .section-title {
+        line-height: 1.45;
+        letter-spacing: 0;
+      }
+
+      html[lang="ar"] .paths-link:hover .chev {
+        transform: translateX(calc(-5 * var(--u)));
+      }
+
+      html[lang="ar"] .grade-card,
+      html[lang="ar"] .course-card,
+      html[lang="ar"] .modal-body {
+        text-align: right;
+      }
+
+      html[lang="ar"] .grade-card:hover .card-action-link .chev,
+      html[lang="ar"] .course-card:hover .card-action-link .chev {
+        transform: translateX(-4px);
+      }
+
+      html[lang="ar"] .modal-close {
+        right: auto;
+        left: 14px;
+      }
+
+      /* Keep the 1440×1280 hero coordinate canvas pinned cleanly in LTR */
+      .hero-stage {
+        direction: ltr;
+      }
+
+      .lang-btn {
+        position: absolute;
+        left: calc(1224 * var(--u));
+        top: calc(14 * var(--u));
+        width: calc(74 * var(--u));
+        height: calc(45 * var(--u));
+        border: calc(1.5 * var(--u)) solid rgba(255, 255, 255, 0.55);
+        border-radius: calc(23 * var(--u));
+        background: rgba(255, 255, 255, 0.22);
+        backdrop-filter: blur(calc(12 * var(--u)));
+        -webkit-backdrop-filter: blur(calc(12 * var(--u)));
+        color: var(--white);
+        font-family: "Inter", "Cairo", system-ui, sans-serif;
+        font-weight: 500;
+        font-size: calc(16.5 * var(--u));
+        line-height: 1;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        white-space: nowrap;
+        pointer-events: auto;
+        box-shadow: 0 calc(4 * var(--u)) calc(14 * var(--u)) rgba(20, 54, 96, 0.14);
+        transition: transform 0.2s var(--ease-hover), background-color 0.2s var(--ease-hover);
+      }
+
+      .lang-btn:hover {
+        transform: translateY(calc(-2 * var(--u)));
+        background: rgba(255, 255, 255, 0.34);
+      }
+
+      .footer-lang-btn {
+        border: 1px solid rgba(255, 255, 255, 0.35);
+        border-radius: 18px;
+        background: rgba(255, 255, 255, 0.1);
+        color: var(--white);
+        padding: 6px 14px;
+        font-size: 13.5px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background-color 0.18s var(--ease-hover), transform 0.18s var(--ease-hover);
+      }
+
+      .footer-lang-btn:hover {
+        background: rgba(255, 255, 255, 0.2);
+        transform: translateY(-1px);
+      }
+
+      .nav-end {
+        display: contents;
+      }
+
+      img,
+      video,
+      svg {
+        display: block;
+      }
+
+      button,
+      a {
+        font-family: inherit;
+        color: inherit;
+      }
+
+      button:focus-visible,
+      a:focus-visible,
+      input:focus-visible,
+      select:focus-visible {
+        outline: 3px solid var(--yellow);
+        outline-offset: 3px;
+      }
+
+      /* ===== 1440 × 1280 (9:8) Hero Frame ===== */
+      .hero-stage {
+        position: relative;
+        width: 100vw;
+        height: calc(1280 * var(--u));
+        overflow: hidden;
+        background: linear-gradient(180deg, #1b5fb8 0%, #58a9ec 58%, #5aa84d 100%);
+      }
+
+      /* Scene media — plate + exact mirror-padded square video */
+      .scene {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+        pointer-events: none;
+        user-select: none;
+        z-index: 0;
+      }
+
+      .scene-box {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+
+      .scene-plate {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center center;
+      }
+
+      .scene-video {
+        position: absolute;
+        left: 0;
+        top: -6.25%;
+        width: 100%;
+        height: 112.5%;
+        object-fit: cover;
+        object-position: center center;
+        pointer-events: none;
+      }
+
+      /* Subtle contrast veil strictly behind headline copy & bottom paths row */
+      .scene-scrim {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+        z-index: 1;
+        background:
+          radial-gradient(
+            ellipse 55% 34% at 50% 34%,
+            rgba(20, 62, 118, 0.16) 0%,
+            rgba(20, 62, 118, 0) 75%
+          ),
+          linear-gradient(
+            180deg,
+            rgba(18, 56, 108, 0.16) 0%,
+            rgba(18, 56, 108, 0) 14%,
+            rgba(22, 62, 38, 0) 64%,
+            rgba(22, 62, 38, 0.34) 72%,
+            rgba(22, 62, 38, 0.22) 100%
+          );
+      }
+
+      /* Overlay UI Layer */
+      .ui-layer {
+        position: relative;
+        width: 100%;
+        height: 100%;
+        z-index: 2;
+      }
+
+      /* ===== Navigation ===== */
+      .site-nav {
+        position: absolute;
+        inset: 0 0 auto 0;
+        height: calc(88 * var(--u));
+        pointer-events: none;
+        z-index: 10;
+      }
+
+      .brand-logo {
+        position: absolute;
+        left: calc(31 * var(--u));
+        top: calc(23 * var(--u));
+        display: inline-flex;
+        align-items: center;
+        gap: calc(9 * var(--u));
+        text-decoration: none;
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: calc(29.5 * var(--u));
+        line-height: 1;
+        letter-spacing: -0.01em;
+        color: var(--white);
+        text-shadow: 0 calc(2 * var(--u)) calc(10 * var(--u)) rgba(20, 56, 102, 0.25);
+        white-space: nowrap;
+        pointer-events: auto;
+        transition: transform 0.2s var(--ease-hover);
+      }
+
+      .brand-logo:hover {
+        transform: translateY(calc(-2 * var(--u)));
+      }
+
+      .brand-mark {
+        width: calc(31 * var(--u));
+        height: calc(31 * var(--u));
+        flex-shrink: 0;
+      }
+
+      .nav-pill {
+        position: absolute;
+        left: calc(443 * var(--u));
+        top: calc(13 * var(--u));
+        width: calc(546 * var(--u));
+        height: calc(50 * var(--u));
+        padding-left: calc(49 * var(--u));
+        padding-right: calc(34 * var(--u));
+        border-radius: calc(25 * var(--u));
+        background: var(--nav-bg);
+        backdrop-filter: blur(calc(12 * var(--u)));
+        -webkit-backdrop-filter: blur(calc(12 * var(--u)));
+        box-shadow:
+          inset 0 calc(1 * var(--u)) 0 rgba(255, 255, 255, 0.28),
+          0 calc(4 * var(--u)) calc(18 * var(--u)) rgba(20, 56, 98, 0.14);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        pointer-events: auto;
+        transition: transform 0.2s var(--ease-hover), background-color 0.2s var(--ease-hover);
+      }
+
+      .nav-pill:hover {
+        transform: translateY(calc(-2 * var(--u)));
+        background: rgba(173, 196, 174, 0.56);
+      }
+
+      .nav-link {
+        font-family: "Inter", system-ui, sans-serif;
+        font-weight: 500;
+        font-size: calc(19.5 * var(--u));
+        line-height: 1;
+        color: var(--white);
+        text-decoration: none;
+        white-space: nowrap;
+        flex-shrink: 0;
+        text-shadow: 0 calc(1 * var(--u)) calc(6 * var(--u)) rgba(20, 52, 86, 0.18);
+        transition: transform 0.18s var(--ease-hover), opacity 0.18s var(--ease-hover);
+      }
+
+      .nav-link:hover {
+        transform: translateY(calc(-1 * var(--u)));
+        opacity: 0.88;
+      }
+
+      .join-btn {
+        position: absolute;
+        left: calc(1311 * var(--u));
+        top: calc(14 * var(--u));
+        width: calc(105 * var(--u));
+        height: calc(45 * var(--u));
+        border: 0;
+        border-radius: calc(23 * var(--u));
+        background: var(--white);
+        color: var(--green-text);
+        font-family: "Inter", system-ui, sans-serif;
+        font-weight: 500;
+        font-size: calc(18.5 * var(--u));
+        line-height: 1;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        white-space: nowrap;
+        box-shadow: 0 calc(6 * var(--u)) calc(18 * var(--u)) rgba(20, 54, 96, 0.18);
+        pointer-events: auto;
+        transition: transform 0.2s var(--ease-hover), box-shadow 0.2s var(--ease-hover);
+      }
+
+      .join-btn:hover {
+        transform: translateY(calc(-2 * var(--u)));
+        box-shadow: 0 calc(10 * var(--u)) calc(24 * var(--u)) rgba(20, 54, 96, 0.24);
+      }
+
+      /* ===== Centered Hero Copy ===== */
+      .hero-copy {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 0;
+        text-align: center;
+        pointer-events: none;
+      }
+
+      .hero-kicker {
+        position: absolute;
+        left: 0;
+        right: 0;
+        /* Cap top sits at y = 203u */
+        top: calc(193 * var(--u));
+        margin: 0;
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: calc(40.5 * var(--u));
+        line-height: 1;
+        letter-spacing: 0.03em;
+        color: var(--white);
+        text-shadow: 0 calc(3 * var(--u)) calc(14 * var(--u)) rgba(28, 70, 120, 0.26);
+        will-change: transform, opacity, filter;
+      }
+
+      .hero-headline {
+        position: absolute;
+        left: 0;
+        right: 0;
+        /* Cap top sits at y = 261u */
+        top: calc(242 * var(--u));
+        margin: 0;
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: calc(143.5 * var(--u));
+        line-height: calc(118 * var(--u));
+        letter-spacing: -0.02em;
+        color: var(--white);
+        text-shadow: var(--headline-shadow);
+      }
+
+      .hl-line {
+        display: block;
+        will-change: transform, opacity, filter;
+      }
+
+      .hero-subline {
+        position: absolute;
+        left: 50%;
+        transform: translateX(-50%);
+        top: calc(507 * var(--u));
+        width: calc(640 * var(--u));
+        margin: 0;
+        font-family: "Inter", system-ui, sans-serif;
+        font-weight: 400;
+        font-size: calc(21.2 * var(--u));
+        line-height: calc(27 * var(--u));
+        color: var(--white);
+        text-shadow: 0 calc(2 * var(--u)) calc(12 * var(--u)) rgba(22, 62, 112, 0.34);
+        will-change: transform, opacity, filter;
+      }
+
+      /* Primary & Secondary CTAs */
+      .hero-actions {
+        position: absolute;
+        left: 50%;
+        top: calc(617 * var(--u));
+        transform: translateX(-50%);
+        display: flex;
+        align-items: center;
+        gap: calc(13 * var(--u));
+        pointer-events: auto;
+      }
+
+      .pill-btn {
+        border: 0;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: calc(10 * var(--u));
+        white-space: nowrap;
+        text-decoration: none;
+        font-family: "Inter", system-ui, sans-serif;
+        font-weight: 500;
+        transition:
+          transform 0.2s var(--ease-hover),
+          box-shadow 0.2s var(--ease-hover),
+          background-color 0.2s var(--ease-hover);
+        will-change: transform, opacity, filter;
+      }
+
+      .pill-btn:hover {
+        transform: translateY(calc(-2 * var(--u)));
+      }
+
+      .pill-primary {
+        min-width: calc(144 * var(--u));
+        height: calc(59 * var(--u));
+        padding: 0 calc(26 * var(--u));
+        border-radius: calc(30 * var(--u));
+        background: var(--white);
+        color: var(--green-text);
+        font-size: calc(22 * var(--u));
+        box-shadow: 0 calc(8 * var(--u)) calc(22 * var(--u)) rgba(20, 58, 92, 0.22);
+      }
+
+      .pill-primary:hover {
+        box-shadow: 0 calc(12 * var(--u)) calc(28 * var(--u)) rgba(20, 58, 92, 0.28);
+      }
+
+      .pill-secondary {
+        min-width: calc(184 * var(--u));
+        height: calc(58 * var(--u));
+        margin-top: calc(2 * var(--u));
+        padding: 0 calc(24 * var(--u));
+        border-radius: calc(29 * var(--u));
+        background: var(--secondary-bg);
+        backdrop-filter: blur(calc(12 * var(--u)));
+        -webkit-backdrop-filter: blur(calc(12 * var(--u)));
+        color: var(--white);
+        font-size: calc(19.5 * var(--u));
+        text-shadow: 0 calc(1 * var(--u)) calc(6 * var(--u)) rgba(20, 52, 74, 0.22);
+        box-shadow:
+          inset 0 calc(1 * var(--u)) 0 rgba(255, 255, 255, 0.34),
+          0 calc(8 * var(--u)) calc(22 * var(--u)) rgba(18, 54, 48, 0.16);
+      }
+
+      .pill-secondary:hover {
+        background: rgba(204, 218, 173, 0.72);
+        box-shadow:
+          inset 0 calc(1 * var(--u)) 0 rgba(255, 255, 255, 0.42),
+          0 calc(12 * var(--u)) calc(26 * var(--u)) rgba(18, 54, 48, 0.22);
+      }
+
+      .play-tri-sm {
+        width: calc(17 * var(--u));
+        height: calc(18 * var(--u));
+        flex-shrink: 0;
+      }
+
+      /* ===== Learning Paths Section (1440×1280 Coordinates) ===== */
+      .paths-section {
+        position: absolute;
+        inset: 0;
+        pointer-events: none;
+      }
+
+      .paths-title {
+        position: absolute;
+        left: calc(137 * var(--u));
+        top: calc(866 * var(--u));
+        margin: 0;
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: calc(36 * var(--u));
+        line-height: 1;
+        letter-spacing: 0.01em;
+        color: var(--white);
+        text-shadow: 0 calc(3 * var(--u)) calc(14 * var(--u)) rgba(18, 54, 34, 0.46);
+        pointer-events: auto;
+        will-change: transform, opacity, filter;
+      }
+
+      .paths-link {
+        position: absolute;
+        right: calc(132 * var(--u)); /* 1440 - 1308 = 132 */
+        top: calc(871 * var(--u));
+        display: inline-flex;
+        align-items: center;
+        gap: calc(6 * var(--u));
+        font-family: "Inter", system-ui, sans-serif;
+        font-weight: 500;
+        font-size: calc(22 * var(--u));
+        line-height: 1;
+        color: var(--white);
+        text-decoration: none;
+        white-space: nowrap;
+        text-shadow: 0 calc(2 * var(--u)) calc(10 * var(--u)) rgba(18, 54, 34, 0.48);
+        pointer-events: auto;
+        cursor: pointer;
+        transition: transform 0.2s var(--ease-hover);
+        will-change: transform, opacity, filter;
+      }
+
+      .paths-link .chev {
+        display: inline-block;
+        transition: transform 0.2s var(--ease-hover);
+      }
+
+      .paths-link:hover .chev {
+        transform: translateX(calc(5 * var(--u)));
+      }
+
+      .cards-row {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+      }
+
+      .path-card {
+        position: absolute;
+        top: calc(913 * var(--u));
+        width: calc(378 * var(--u));
+        height: calc(273 * var(--u));
+        border-radius: calc(15 * var(--u));
+        border: 0;
+        padding: 0;
+        overflow: hidden;
+        cursor: pointer;
+        background: linear-gradient(135deg, #4b96dd 0%, #6ac9a4 100%);
+        box-shadow: var(--soft-shadow);
+        pointer-events: auto;
+        text-align: left;
+        transition:
+          transform 0.26s var(--ease-hover),
+          box-shadow 0.26s var(--ease-hover);
+        will-change: transform, opacity, filter;
+      }
+
+      .path-card:nth-child(1) {
+        left: calc(133 * var(--u));
+      }
+
+      .path-card:nth-child(2) {
+        left: calc(531 * var(--u));
+      }
+
+      .path-card:nth-child(3) {
+        left: calc(929 * var(--u));
+      }
+
+      .path-card:hover {
+        transform: translateY(calc(-8 * var(--u)));
+        box-shadow: 0 calc(18 * var(--u)) calc(38 * var(--u)) rgba(14, 42, 28, 0.34);
+      }
+
+      .card-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.38s var(--ease-hover);
+      }
+
+      .path-card:hover .card-img {
+        transform: scale(1.05);
+      }
+
+      .card-scrim {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          180deg,
+          rgba(16, 40, 28, 0) 52%,
+          rgba(16, 40, 28, 0.56) 100%
+        );
+        pointer-events: none;
+      }
+
+      .card-play {
+        position: absolute;
+        left: calc(20 * var(--u));
+        bottom: calc(20 * var(--u));
+        width: calc(34 * var(--u));
+        height: calc(34 * var(--u));
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        filter: drop-shadow(0 calc(2 * var(--u)) calc(8 * var(--u)) rgba(16, 40, 28, 0.35));
+      }
+
+      .card-play svg {
+        width: calc(28 * var(--u));
+        height: calc(30 * var(--u));
+      }
+
+      .card-label {
+        position: absolute;
+        left: calc(64 * var(--u));
+        right: calc(18 * var(--u));
+        bottom: calc(23 * var(--u));
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: calc(22 * var(--u));
+        line-height: 1.08;
+        color: var(--white);
+        text-shadow: 0 calc(2 * var(--u)) calc(10 * var(--u)) rgba(12, 34, 24, 0.52);
+        pointer-events: none;
+      }
+
+      /* ===== Content Sections Below Hero (English Primary) ===== */
+      .page-section {
+        position: relative;
+        padding: clamp(68px, 7.5vw, 112px) clamp(20px, 8vw, 132px);
+        color: #1c3a2c;
+        scroll-margin-top: 24px;
+      }
+
+      .section-inner {
+        max-width: 1180px;
+        margin: 0 auto;
+      }
+
+      .section-eyebrow {
+        margin: 0 0 10px;
+        font-family: "Inter", system-ui, sans-serif;
+        font-weight: 500;
+        font-size: 13.5px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--green-text);
+      }
+
+      .section-title {
+        margin: 0 0 14px;
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: clamp(32px, 3.6vw, 48px);
+        line-height: 1.06;
+        letter-spacing: -0.01em;
+        color: #1c3a2c;
+        text-wrap: balance;
+      }
+
+      .section-lead {
+        margin: 0;
+        max-width: 64ch;
+        font-size: 16.5px;
+        line-height: 1.65;
+        color: #3a5648;
+      }
+
+      /* About Us */
+      .about-section {
+        background: #f5fbf7;
+        border-top: 1px solid #dfeee4;
+      }
+
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1.06fr 0.94fr;
+        gap: clamp(32px, 5vw, 72px);
+        align-items: center;
+      }
+
+      .about-highlights {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-top: 32px;
+        padding-top: 26px;
+        border-top: 1px solid #d7e8dc;
+      }
+
+      .about-stat-title {
+        margin: 0 0 6px;
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 21px;
+        line-height: 1.15;
+        color: var(--green-text);
+      }
+
+      .about-stat-desc {
+        margin: 0;
+        font-size: 14px;
+        line-height: 1.5;
+        color: #415e4f;
+      }
+
+      .about-visual {
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        aspect-ratio: 4 / 3;
+        background: linear-gradient(135deg, #4b96dd 0%, #7ad1ab 100%);
+        box-shadow: 0 18px 42px rgba(24, 62, 46, 0.14);
+      }
+
+      .about-visual img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 32% 84%;
+      }
+
+      .about-actions {
+        margin-top: 28px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      .btn-solid-green {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 48px;
+        padding: 0 26px;
+        border: 0;
+        border-radius: 24px;
+        background: var(--green-text);
+        color: var(--white);
+        font-size: 15.5px;
+        font-weight: 500;
+        text-decoration: none;
+        cursor: pointer;
+        transition: transform 0.2s var(--ease-hover), background-color 0.2s var(--ease-hover);
+      }
+
+      .btn-solid-green:hover {
+        transform: translateY(-2px);
+        background: #2f694b;
+      }
+
+      .btn-soft-outline {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 48px;
+        padding: 0 24px;
+        border: 1.5px solid #bdd8c8;
+        border-radius: 24px;
+        background: #ffffff;
+        color: var(--green-text);
+        font-size: 15.5px;
+        font-weight: 500;
+        text-decoration: none;
+        cursor: pointer;
+        transition: transform 0.2s var(--ease-hover), border-color 0.2s var(--ease-hover);
+      }
+
+      .btn-soft-outline:hover {
+        transform: translateY(-2px);
+        border-color: var(--green-text);
+      }
+
+      /* Lessons Section (6 Grades) */
+      .lessons-section {
+        background: #ffffff;
+        border-top: 1px solid #e3efe7;
+      }
+
+      .section-top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: flex-end;
+        justify-content: space-between;
+        gap: 24px;
+        margin-bottom: 36px;
+      }
+
+      .stage-filter {
+        display: inline-flex;
+        align-items: center;
+        gap: 4px;
+        padding: 4px;
+        border-radius: 14px;
+        background: #eef6f1;
+      }
+
+      .filter-btn {
+        border: 0;
+        border-radius: 10px;
+        padding: 9px 18px;
+        background: transparent;
+        color: #365646;
+        font-size: 14px;
+        font-weight: 500;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background-color 0.18s var(--ease-hover), color 0.18s var(--ease-hover), box-shadow 0.18s var(--ease-hover);
+      }
+
+      .filter-btn:hover {
+        color: #1c3a2c;
+      }
+
+      .filter-btn.is-active {
+        background: #ffffff;
+        color: var(--green-text);
+        box-shadow: 0 2px 8px rgba(20, 56, 38, 0.1);
+      }
+
+      .grades-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+      }
+
+      .grade-card {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        padding: 26px;
+        border: 1px solid #dfede4;
+        border-radius: 18px;
+        background: #f8fcf9;
+        color: #1c3a2c;
+        text-align: left;
+        cursor: pointer;
+        transition: transform 0.22s var(--ease-hover), box-shadow 0.22s var(--ease-hover), border-color 0.22s var(--ease-hover);
+      }
+
+      .grade-card:hover {
+        transform: translateY(-5px);
+        border-color: #b7d7c4;
+        box-shadow: 0 14px 32px rgba(20, 58, 40, 0.09);
+      }
+
+      .grade-card[hidden] {
+        display: none;
+      }
+
+      .grade-index {
+        width: 44px;
+        height: 44px;
+        border-radius: 12px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 18px;
+        color: #1c3a2c;
+        margin-bottom: 18px;
+      }
+
+      .grade-index.accent-yellow { background: var(--yellow); }
+      .grade-index.accent-mint { background: var(--mint); }
+      .grade-index.accent-purple { background: var(--purple); }
+
+      .grade-meta {
+        margin: 0 0 6px;
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--green-text);
+      }
+
+      .grade-title {
+        margin: 0 0 4px;
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 23px;
+        line-height: 1.15;
+        color: #1c3a2c;
+      }
+
+      .grade-sub-ar {
+        margin: 0 0 12px;
+        font-size: 13.5px;
+        color: #547264;
+      }
+
+      .grade-desc {
+        margin: 0 0 20px;
+        font-size: 14.5px;
+        line-height: 1.55;
+        color: #3a5648;
+      }
+
+      .card-action-link {
+        margin-top: auto;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 14.5px;
+        font-weight: 500;
+        color: var(--green-text);
+      }
+
+      .card-action-link .chev {
+        display: inline-block;
+        transition: transform 0.2s var(--ease-hover);
+      }
+
+      .grade-card:hover .card-action-link .chev,
+      .course-card:hover .card-action-link .chev {
+        transform: translateX(4px);
+      }
+
+      /* Official Tool & Language Icons */
+      .grade-top {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+
+      .grade-top .grade-index {
+        margin-bottom: 0;
+      }
+
+      .grade-icons {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .grade-icons img {
+        width: 24px;
+        height: 24px;
+        object-fit: contain;
+      }
+
+      .tools-strip {
+        display: grid;
+        grid-template-columns: repeat(8, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 30px;
+      }
+
+      .tool-tile {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 16px 8px;
+        border: 1px solid #d8e6f5;
+        border-radius: 16px;
+        background: #ffffff;
+        color: #1c3a2c;
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        box-shadow: 0 4px 14px rgba(24, 62, 104, 0.05);
+        transition: transform 0.2s var(--ease-hover), box-shadow 0.2s var(--ease-hover), border-color 0.2s var(--ease-hover);
+      }
+
+      .tool-tile:hover {
+        transform: translateY(-4px);
+        border-color: #9dc5ec;
+        box-shadow: 0 12px 24px rgba(24, 62, 104, 0.11);
+      }
+
+      .tool-tile img {
+        width: 36px;
+        height: 36px;
+        object-fit: contain;
+      }
+
+      .course-icons {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 14px;
+      }
+
+      .course-icons img {
+        width: 28px;
+        height: 28px;
+        object-fit: contain;
+      }
+
+      .modal-icons {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin-bottom: 12px;
+      }
+
+      .modal-icons img {
+        width: 30px;
+        height: 30px;
+        object-fit: contain;
+      }
+
+      @media (max-width: 1024px) {
+        .tools-strip {
+          grid-template-columns: repeat(4, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 520px) {
+        .tools-strip {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      /* Courses Section (3 Featured Courses) */
+      .courses-section {
+        background: #eef6ff;
+        border-top: 1px solid #d9e8f8;
+      }
+
+      .courses-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 26px;
+        margin-top: 30px;
+      }
+
+      .course-card {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+        border: 1px solid #d8e6f5;
+        border-radius: 18px;
+        overflow: hidden;
+        background: #ffffff;
+        color: #1c3a2c;
+        text-align: left;
+        cursor: pointer;
+        box-shadow: 0 8px 24px rgba(24, 62, 104, 0.06);
+        transition: transform 0.24s var(--ease-hover), box-shadow 0.24s var(--ease-hover);
+      }
+
+      .course-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 18px 38px rgba(24, 62, 104, 0.12);
+      }
+
+      .course-thumb {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        overflow: hidden;
+        background: linear-gradient(135deg, #5da8ef 0%, #83d9b8 100%);
+      }
+
+      .course-thumb img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.36s var(--ease-hover);
+      }
+
+      .course-card:hover .course-thumb img {
+        transform: scale(1.05);
+      }
+
+      .course-body {
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+        padding: 22px 24px 24px;
+      }
+
+      .course-meta {
+        margin: 0 0 8px;
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--green-text);
+      }
+
+      .course-title {
+        margin: 0 0 10px;
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 22px;
+        line-height: 1.18;
+        color: #1c3a2c;
+      }
+
+      .course-desc {
+        margin: 0 0 18px;
+        font-size: 14.5px;
+        line-height: 1.58;
+        color: #3a5648;
+      }
+
+      @media (max-width: 1024px) {
+        .about-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .grades-grid,
+        .courses-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 680px) {
+        .about-highlights,
+        .grades-grid,
+        .courses-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .stage-filter {
+          width: 100%;
+          justify-content: space-between;
+        }
+
+        .filter-btn {
+          flex: 1;
+          padding: 9px 10px;
+          font-size: 13.5px;
+          text-align: center;
+        }
+      }
+
+      /* Quiet anchored footer right below the content sections */
+      .site-footer {
+        background-color: var(--green-deep);
+        color: rgba(255, 255, 255, 0.88);
+        padding: 28px clamp(20px, 8vw, 132px);
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        font-size: 14px;
+      }
+
+      .footer-brand {
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 19px;
+        color: var(--white);
+      }
+
+      .footer-links {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 24px;
+      }
+
+      .footer-links a {
+        text-decoration: none;
+        color: rgba(255, 255, 255, 0.86);
+        transition: color 0.18s var(--ease-hover);
+      }
+
+      .footer-links a:hover {
+        color: var(--yellow);
+      }
+
+      .footer-copy {
+        color: rgba(255, 255, 255, 0.68);
+        font-size: 13px;
+      }
+
+      /* ===== Interactive Modals (Preview / Join / Team) ===== */
+      .modal-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 100;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+        background: rgba(16, 42, 68, 0.58);
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+        opacity: 0;
+        pointer-events: none;
+        transition: opacity 0.22s var(--ease-hover);
+      }
+
+      .modal-backdrop.is-open {
+        opacity: 1;
+        pointer-events: auto;
+      }
+
+      .modal-dialog {
+        position: relative;
+        width: 100%;
+        max-width: 580px;
+        max-height: 90vh;
+        overflow-y: auto;
+        border-radius: 22px;
+        background: #ffffff;
+        color: #1c3a2c;
+        box-shadow: 0 24px 64px rgba(10, 32, 54, 0.34);
+        transform: translateY(16px) scale(0.98);
+        transition: transform 0.26s var(--ease-hover);
+      }
+
+      .modal-dialog.is-wide {
+        max-width: 740px;
+      }
+
+      .modal-backdrop.is-open .modal-dialog {
+        transform: translateY(0) scale(1);
+      }
+
+      .modal-close {
+        position: absolute;
+        top: 14px;
+        right: 14px;
+        width: 38px;
+        height: 38px;
+        border: 0;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.92);
+        color: #1c3a2c;
+        font-size: 22px;
+        line-height: 1;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 14px rgba(16, 42, 68, 0.16);
+        z-index: 2;
+        transition: transform 0.18s var(--ease-hover);
+      }
+
+      .modal-close:hover {
+        transform: scale(1.06);
+      }
+
+      .modal-media {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        max-height: 290px;
+        object-fit: cover;
+        display: block;
+      }
+
+      .modal-body {
+        padding: 24px 28px 28px;
+      }
+
+      .modal-meta {
+        font-size: 13px;
+        font-weight: 500;
+        color: var(--green-text);
+        margin: 0 0 8px;
+      }
+
+      .modal-title {
+        font-family: "Grandstander", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 30px;
+        line-height: 1.08;
+        margin: 0 0 12px;
+        color: #1c3a2c;
+      }
+
+      .modal-text {
+        font-size: 15.5px;
+        line-height: 1.6;
+        color: #365245;
+        margin: 0 0 18px;
+      }
+
+      .modal-list {
+        list-style: none;
+        padding: 0;
+        margin: 0 0 22px;
+        display: grid;
+        gap: 10px;
+      }
+
+      .modal-list li {
+        font-size: 14.5px;
+        line-height: 1.45;
+        color: #274336;
+        padding: 10px 14px;
+        border-radius: 12px;
+        background: #f1f8f4;
+      }
+
+      .grade-units-preview {
+        width: 100%;
+        display: grid;
+        gap: 6px;
+        margin: -6px 0 18px;
+        padding-top: 12px;
+        border-top: 1px dashed #d6e7dd;
+      }
+
+      .grade-unit-line {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 12.5px;
+        line-height: 1.35;
+        color: #2d5140;
+      }
+
+      .grade-unit-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--green-text);
+        flex-shrink: 0;
+      }
+
+      .grade-unit-dot.is-alt {
+        background: #7c5fd6;
+      }
+
+      .topic-icon-badge {
+        width: 24px;
+        height: 24px;
+        border-radius: 7px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        color: #1f5c41;
+        background: #e4f4ec;
+      }
+
+      .topic-icon-badge.is-ai { color: #5b3ec2; background: #ede7fd; }
+      .topic-icon-badge.is-sec { color: #195f91; background: #e3f1fc; }
+      .topic-icon-badge.is-data { color: #8c5c00; background: #fff3cc; }
+      .topic-icon-badge.is-ui { color: #0e6b5b; background: #dff5f0; }
+
+      .topic-icon-badge svg {
+        width: 15px;
+        height: 15px;
+        display: block;
+      }
+
+      .modal-units {
+        display: grid;
+        gap: 16px;
+        margin: 0 0 22px;
+      }
+
+      .modal-unit-group {
+        border: 1px solid #dfede4;
+        border-radius: 16px;
+        padding: 14px;
+        background: #f9fcfa;
+      }
+
+      .modal-unit-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        margin: 0 0 10px;
+        padding-bottom: 8px;
+        border-bottom: 1px solid #e3efe8;
+      }
+
+      .modal-unit-title {
+        margin: 0;
+        font-size: 14.5px;
+        font-weight: 700;
+        color: #1c3a2c;
+        line-height: 1.35;
+      }
+
+      .modal-unit-list {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+        display: grid;
+        gap: 8px;
+      }
+
+      .modal-unit-row {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 9px 11px;
+        border-radius: 11px;
+        background: #ffffff;
+        border: 1px solid #e6f1ea;
+        font-size: 13.5px;
+        line-height: 1.4;
+        color: #274336;
+      }
+
+      .lesson-row-icons {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        flex-shrink: 0;
+      }
+
+      .lesson-row-icons img {
+        width: 22px;
+        height: 22px;
+        object-fit: contain;
+        display: block;
+      }
+
+      .lesson-row-title {
+        flex: 1 1 auto;
+        min-width: 0;
+      }
+
+      .lesson-page-num {
+        flex-shrink: 0;
+        font-size: 11.5px;
+        font-weight: 500;
+        color: #547264;
+        background: #eef6f1;
+        padding: 2px 8px;
+        border-radius: 999px;
+        white-space: nowrap;
+      }
+
+      .modal-ref-note {
+        margin: 0 0 18px;
+        font-size: 12.5px;
+        color: #4f6c5e;
+        background: #f3f9f5;
+        border-radius: 10px;
+        padding: 8px 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .modal-ref-link {
+        color: var(--green-text);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .modal-ref-link:hover {
+        text-decoration: underline;
+      }
+
+      .modal-cta {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        height: 48px;
+        padding: 0 26px;
+        border: 0;
+        border-radius: 24px;
+        background: var(--green-text);
+        color: var(--white);
+        font-size: 16px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: transform 0.18s var(--ease-hover), background-color 0.18s var(--ease-hover);
+      }
+
+      .modal-cta:hover {
+        transform: translateY(-2px);
+        background: #2f694b;
+      }
+
+      /* Mini interactive Scratch-style block demo inside Preview modal */
+      .mini-sandbox {
+        border-radius: 14px;
+        background: #eef6ff;
+        padding: 16px;
+        margin-bottom: 20px;
+      }
+
+      .mini-blocks {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-bottom: 12px;
+      }
+
+      .mini-block {
+        border: 0;
+        border-radius: 10px;
+        padding: 8px 13px;
+        font-size: 13px;
+        font-weight: 500;
+        color: #1c3a2c;
+        cursor: pointer;
+        transition: transform 0.16s var(--ease-hover);
+      }
+
+      .mini-block:hover {
+        transform: translateY(-2px);
+      }
+
+      .mini-block.blk-yellow { background: var(--yellow); }
+      .mini-block.blk-mint { background: var(--mint); }
+      .mini-block.blk-purple { background: var(--purple); }
+
+      .mini-stage {
+        position: relative;
+        height: 62px;
+        border-radius: 10px;
+        background: linear-gradient(180deg, #b8e1ff 0%, #ddf3ff 68%, #90d57d 68%, #6fbc60 100%);
+        overflow: hidden;
+        display: flex;
+        align-items: center;
+        padding: 0 16px;
+      }
+
+      .mini-bot {
+        width: 34px;
+        height: 34px;
+        border-radius: 10px;
+        background: #ffffff;
+        border: 2px solid #4c9be8;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Inter", sans-serif;
+        font-weight: 500;
+        font-size: 11px;
+        color: #1e4f82;
+        box-shadow: 0 4px 10px rgba(24, 70, 120, 0.16);
+        transition: transform 0.35s var(--ease-hover);
+      }
+
+      .mini-output {
+        font-size: 13px;
+        color: #2f5578;
+        margin: 8px 0 0;
+      }
+
+      /* Form inside Join modal */
+      .join-form {
+        display: grid;
+        gap: 14px;
+      }
+
+      .form-field {
+        display: grid;
+        gap: 6px;
+      }
+
+      .form-field label {
+        font-size: 13.5px;
+        font-weight: 500;
+        color: #264436;
+      }
+
+      .form-field input,
+      .form-field select {
+        height: 44px;
+        padding: 0 14px;
+        border: 1.5px solid #c9ded3;
+        border-radius: 12px;
+        font-family: inherit;
+        font-size: 15px;
+        color: #1c3a2c;
+        background: #ffffff;
+      }
+
+      .form-error {
+        margin: 0;
+        font-size: 13px;
+        color: #b42318;
+      }
+
+      .team-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+
+      .team-card {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        padding: 20px;
+        border-radius: 18px;
+        background: linear-gradient(135deg, #f3faf6 0%, #eaf4ee 100%);
+        border: 1px solid #d5e8dc;
+      }
+
+      .team-photo-frame {
+        position: relative;
+        width: 142px;
+        height: 166px;
+        border-radius: 18px;
+        overflow: hidden;
+        flex-shrink: 0;
+        background: #1c2422;
+        border: 3px solid #ffffff;
+        box-shadow: 0 12px 28px rgba(18, 62, 40, 0.18), 0 0 0 1px rgba(28, 124, 76, 0.18);
+      }
+
+      .team-photo {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 47% 14%;
+        display: block;
+        filter: brightness(1.06) contrast(1.04) saturate(1.04);
+      }
+
+      .team-avatar {
+        width: 56px;
+        height: 56px;
+        border-radius: 16px;
+        background: var(--green-text);
+        color: #ffffff;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Grandstander", "Cairo", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 20px;
+        flex-shrink: 0;
+        letter-spacing: 0.02em;
+      }
+
+      @media (max-width: 560px) {
+        .team-card {
+          flex-direction: column;
+          text-align: center;
+          gap: 16px;
+        }
+
+        .team-photo-frame {
+          width: 152px;
+          height: 176px;
+        }
+      }
+
+      .team-info {
+        flex: 1 1 auto;
+        min-width: 0;
+      }
+
+      .team-name {
+        font-family: "Grandstander", "Cairo", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 20px;
+        margin: 0 0 4px;
+        color: #1c3a2c;
+      }
+
+      .team-role {
+        font-size: 13px;
+        color: var(--green-text);
+        font-weight: 600;
+        margin: 0 0 8px;
+      }
+
+      .team-bio {
+        font-size: 14px;
+        line-height: 1.55;
+        color: #3a5649;
+        margin: 0;
+      }
+
+      .instructor-skills {
+        margin-bottom: 18px;
+      }
+
+      .instructor-skills-title {
+        font-family: "Grandstander", "Cairo", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 15.5px;
+        color: #1c3a2c;
+        margin: 0 0 10px;
+      }
+
+      .instructor-skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(145px, 1fr));
+        gap: 10px;
+      }
+
+      .instructor-skill {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 12px;
+        border-radius: 13px;
+        background: #f4faf6;
+        border: 1px solid #d7eade;
+      }
+
+      .instructor-skill.is-wide {
+        grid-column: span 2;
+      }
+
+      .instructor-skill img {
+        width: 28px;
+        height: 28px;
+        object-fit: contain;
+        flex-shrink: 0;
+        display: block;
+      }
+
+      .instructor-skill-info {
+        min-width: 0;
+      }
+
+      .instructor-skill-name {
+        display: block;
+        font-size: 13.5px;
+        font-weight: 600;
+        line-height: 1.3;
+        color: #1c3a2c;
+      }
+
+      .instructor-skill-sub {
+        display: block;
+        font-size: 11.5px;
+        line-height: 1.3;
+        color: #4f6f60;
+        margin-top: 2px;
+      }
+
+      @media (max-width: 560px) {
+        .instructor-skill.is-wide {
+          grid-column: span 1;
+        }
+      }
+
+      .portfolio-header {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 14px;
+      }
+
+      .portfolio-header .modal-title {
+        margin: 0;
+      }
+
+      .portfolio-add-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        border: 0;
+        border-radius: 12px;
+        padding: 9px 14px;
+        background: var(--green-text);
+        color: #ffffff;
+        font-family: inherit;
+        font-size: 13.5px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: transform 0.16s var(--ease-hover), background 0.16s ease;
+      }
+
+      .portfolio-add-btn:hover {
+        background: #17663e;
+        transform: translateY(-1px);
+      }
+
+      .portfolio-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+        gap: 14px;
+        margin-bottom: 16px;
+      }
+
+      .portfolio-card {
+        display: flex;
+        flex-direction: column;
+        border-radius: 16px;
+        background: #f4faf6;
+        border: 1px solid #d7eade;
+        overflow: hidden;
+      }
+
+      .portfolio-thumb-wrap {
+        position: relative;
+        display: block;
+        aspect-ratio: 16 / 9;
+        background: #e5f1ea;
+        overflow: hidden;
+      }
+
+      .portfolio-thumb {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.3s var(--ease-hover);
+      }
+
+      a.portfolio-thumb-wrap:hover .portfolio-thumb {
+        transform: scale(1.03);
+      }
+
+      .portfolio-thumb-placeholder {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #5b826f;
+        font-size: 13px;
+        font-weight: 500;
+      }
+
+      .portfolio-card-body {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding: 13px 14px 14px;
+        flex: 1 1 auto;
+      }
+
+      .portfolio-title {
+        font-family: "Grandstander", "Cairo", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 16px;
+        line-height: 1.3;
+        margin: 0;
+        color: #1c3a2c;
+      }
+
+      .portfolio-desc {
+        font-size: 13.5px;
+        line-height: 1.5;
+        color: #3a5649;
+        margin: 0;
+      }
+
+      .portfolio-card-actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        margin-top: auto;
+        padding-top: 10px;
+        border-top: 1px solid #e1efe6;
+      }
+
+      .portfolio-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--green-text);
+        text-decoration: none;
+      }
+
+      .portfolio-link:hover {
+        text-decoration: underline;
+      }
+
+      .portfolio-card-tools {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        margin-inline-start: auto;
+      }
+
+      .portfolio-tool-btn {
+        border: 1px solid #cce2d5;
+        background: #ffffff;
+        color: #2b4e3e;
+        border-radius: 8px;
+        padding: 4px 9px;
+        font-family: inherit;
+        font-size: 12px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+      }
+
+      .portfolio-tool-btn:hover {
+        background: #e9f5ee;
+      }
+
+      .portfolio-tool-btn.is-danger {
+        color: #b42318;
+        border-color: #f2c8c4;
+      }
+
+      .portfolio-tool-btn.is-danger:hover,
+      .portfolio-tool-btn.is-confirming {
+        background: #b42318;
+        border-color: #b42318;
+        color: #ffffff;
+      }
+
+      .portfolio-empty {
+        text-align: center;
+        padding: 28px 20px;
+        border-radius: 16px;
+        border: 1.5px dashed #bfd9ca;
+        background: #f6fbf8;
+        margin-bottom: 14px;
+      }
+
+      .portfolio-empty-title {
+        font-family: "Grandstander", "Cairo", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 17px;
+        margin: 0 0 6px;
+        color: #1c3a2c;
+      }
+
+      .portfolio-empty-desc {
+        font-size: 14px;
+        color: #466657;
+        margin: 0 0 14px;
+        line-height: 1.55;
+      }
+
+      .portfolio-form {
+        display: grid;
+        gap: 12px;
+        padding: 16px;
+        border-radius: 16px;
+        background: #f4faf6;
+        border: 1px solid #d7eade;
+        margin-bottom: 16px;
+      }
+
+      .portfolio-form-heading {
+        font-family: "Grandstander", "Cairo", system-ui, sans-serif;
+        font-weight: 900;
+        font-size: 16px;
+        margin: 0 0 2px;
+        color: #1c3a2c;
+      }
+
+      .portfolio-file-row {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .portfolio-upload-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 8px 14px;
+        border-radius: 10px;
+        border: 1.5px solid #9ec7b0;
+        background: #ffffff;
+        color: #1c5a3a;
+        font-size: 13.5px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: background 0.15s ease;
+      }
+
+      .portfolio-upload-label:hover {
+        background: #e9f5ee;
+      }
+
+      .portfolio-file-input {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+      }
+
+      .portfolio-preview-wrap {
+        position: relative;
+        max-width: 240px;
+        border-radius: 12px;
+        overflow: hidden;
+        border: 1px solid #cfe3d7;
+        background: #e5f1ea;
+        aspect-ratio: 16 / 9;
+      }
+
+      .portfolio-preview-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+
+      .portfolio-remove-img {
+        position: absolute;
+        top: 6px;
+        inset-inline-end: 6px;
+        width: 26px;
+        height: 26px;
+        border: 0;
+        border-radius: 50%;
+        background: rgba(20, 36, 28, 0.78);
+        color: #ffffff;
+        font-size: 16px;
+        line-height: 1;
+        cursor: pointer;
+      }
+
+      .portfolio-form-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 2px;
+      }
+
+      .portfolio-btn-secondary {
+        border: 1.5px solid #c9ded3;
+        background: #ffffff;
+        color: #1c3a2c;
+        border-radius: 12px;
+        padding: 10px 18px;
+        font-family: inherit;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      .portfolio-btn-secondary:hover {
+        background: #eef6f1;
+      }
+
+      .portfolio-note {
+        font-size: 12.5px;
+        color: #557466;
+        margin: 0;
+        line-height: 1.5;
+      }
+
+      /* ===== Phones (≤ 820px) ===== */
+      @media (max-width: 820px) {
+        .hero-stage {
+          width: 100%;
+          height: auto;
+          min-height: 100svh;
+          display: flex;
+          flex-direction: column;
+        }
+
+        /* 9:8 plate & video sized to hero height and shifted so kids & robot stay in view */
+        .scene {
+          position: absolute;
+          inset: 0;
+          overflow: hidden;
+        }
+
+        .scene-box {
+          position: absolute;
+          top: 0;
+          left: 18%;
+          transform: translateX(-18%);
+          height: 100%;
+          aspect-ratio: 9 / 8;
+          width: auto;
+          min-width: 100%;
+        }
+
+        .scene-scrim {
+          background:
+            linear-gradient(
+              180deg,
+              rgba(18, 56, 108, 0.34) 0%,
+              rgba(18, 56, 108, 0.22) 48%,
+              rgba(18, 52, 34, 0.14) 68%,
+              rgba(18, 52, 34, 0.56) 100%
+            );
+        }
+
+        .ui-layer {
+          position: relative;
+          display: flex;
+          flex-direction: column;
+          min-height: 100svh;
+        }
+
+        .site-nav {
+          position: relative;
+          height: auto;
+          padding: 18px 20px 10px;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          pointer-events: auto;
+        }
+
+        .brand-logo {
+          position: static;
+          font-size: 23px;
+          gap: 7px;
+        }
+
+        .brand-mark {
+          width: 24px;
+          height: 24px;
+        }
+
+        .nav-pill {
+          display: none;
+        }
+
+        .nav-end {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+        }
+
+        .lang-btn {
+          position: static;
+          width: auto;
+          min-width: 52px;
+          height: 40px;
+          padding: 0 12px;
+          border: 1.5px solid rgba(255, 255, 255, 0.55);
+          border-radius: 20px;
+          font-size: 14px;
+        }
+
+        .join-btn {
+          position: static;
+          width: auto;
+          min-width: 88px;
+          height: 40px;
+          padding: 0 16px;
+          border-radius: 20px;
+          font-size: 15px;
+        }
+
+        .hero-copy {
+          position: relative;
+          top: auto;
+          padding: 46px 20px 180px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+
+        .hero-kicker {
+          position: static;
+          font-size: 19px;
+          letter-spacing: 0.04em;
+          margin-bottom: 12px;
+          text-shadow: 0 2px 10px rgba(22, 58, 104, 0.38);
+        }
+
+        html[lang="ar"] .hero-kicker {
+          font-size: 18px;
+          letter-spacing: 0;
+        }
+
+        .hero-headline {
+          position: static;
+          font-size: 51px;
+          line-height: 0.94;
+          margin-bottom: 16px;
+          text-shadow: 0 4px 16px rgba(22, 58, 104, 0.36);
+        }
+
+        html[lang="ar"] .hero-headline {
+          font-size: 44px;
+          line-height: 1.15;
+        }
+
+        .hero-subline {
+          position: static;
+          transform: none;
+          width: 100%;
+          max-width: 350px;
+          font-size: 15.5px;
+          line-height: 1.45;
+          margin-bottom: 24px;
+          text-shadow: 0 2px 10px rgba(20, 54, 96, 0.44);
+        }
+
+        .hero-subline br {
+          display: none;
+        }
+
+        .hero-actions {
+          position: static;
+          transform: none;
+          flex-wrap: wrap;
+          justify-content: center;
+          gap: 10px;
+        }
+
+        .pill-btn {
+          gap: 8px;
+        }
+
+        .pill-primary {
+          min-width: 148px;
+          height: 48px;
+          padding: 0 22px;
+          border-radius: 24px;
+          font-size: 16.5px;
+        }
+
+        .pill-secondary {
+          min-width: 162px;
+          height: 48px;
+          margin-top: 0;
+          padding: 0 20px;
+          border-radius: 24px;
+          font-size: 16px;
+        }
+
+        .play-tri-sm {
+          width: 14px;
+          height: 15px;
+        }
+
+        /* Swipeable horizontal Learning Paths row */
+        .paths-section {
+          position: relative;
+          margin-top: auto;
+          padding: 18px 0 28px;
+          pointer-events: auto;
+        }
+
+        .paths-header {
+          display: flex;
+          align-items: baseline;
+          justify-content: space-between;
+          gap: 12px;
+          padding: 0 20px 14px;
+        }
+
+        .paths-title {
+          position: static;
+          font-size: 23px;
+        }
+
+        .paths-link {
+          position: static;
+          font-size: 15px;
+          gap: 4px;
+        }
+
+        .cards-row {
+          position: static;
+          display: flex;
+          gap: 14px;
+          overflow-x: auto;
+          scroll-snap-type: x mandatory;
+          -webkit-overflow-scrolling: touch;
+          padding: 4px 20px 12px;
+          scrollbar-width: none;
+        }
+
+        .cards-row::-webkit-scrollbar {
+          display: none;
+        }
+
+        .path-card {
+          position: relative;
+          top: auto;
+          left: auto !important;
+          flex: 0 0 78vw;
+          max-width: 310px;
+          height: auto;
+          aspect-ratio: 378 / 273;
+          border-radius: 15px;
+          scroll-snap-align: start;
+          box-shadow: 0 10px 24px rgba(14, 42, 28, 0.32);
+        }
+
+        .path-card:hover {
+          transform: translateY(-6px);
+        }
+
+        .card-play {
+          left: 16px;
+          bottom: 16px;
+          width: 30px;
+          height: 30px;
+        }
+
+        .card-play svg {
+          width: 24px;
+          height: 26px;
+        }
+
+        .card-label {
+          left: 54px;
+          right: 14px;
+          bottom: 19px;
+          font-size: 18px;
+        }
+
+        html[lang="ar"] .card-label {
+          font-size: 15.5px;
+          line-height: 1.32;
+          bottom: 14px;
+        }
+
+        .site-footer {
+          padding: 22px 20px;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 12px;
+        }
+
+        .footer-links {
+          gap: 16px;
+        }
+      }
+
+      /* ===== Reduced Motion Accessibility ===== */
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+
+        .scene-video {
+          display: none !important;
+        }
+
+        *,
+        *::before,
+        *::after {
+          transition: none !important;
+          animation: none !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main id="home" class="hero-stage">
+      <!-- Background Plate & Aligned Mirror-Padded Looping Video -->
+      <div class="scene" aria-hidden="true">
+        <div class="scene-box">
+          <img
+            class="scene-plate"
+            src="/media/hero-plate.jpg"
+            alt="Two curious children and a friendly white-and-blue robot sitting on a sunny green hill exploring floating colorful coding blocks in front of a futuristic learning city"
+            referrerpolicy="no-referrer"
+          />
+          <video
+            id="scene-video"
+            class="scene-video"
+            autoplay
+            loop
+            muted
+            playsinline
+            preload="auto"
+            poster="/media/hero-plate.jpg"
+          >
+            <source src="/media/hero-motion.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+
+      <div class="scene-scrim" aria-hidden="true"></div>
+
+      <!-- Foreground UI Layer -->
+      <div class="ui-layer">
+        <header class="site-nav">
+          <a href="#home" class="brand-logo" data-anim="nav">
+            <svg
+              class="brand-mark"
+              viewBox="0 0 36 36"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <!-- Coding brackets cradling a growing sprout -->
+              <path
+                d="M10.5 11.5L4.5 18L10.5 24.5"
+                stroke="#FFFFFF"
+                stroke-width="3.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M25.5 11.5L31.5 18L25.5 24.5"
+                stroke="#FFFFFF"
+                stroke-width="3.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M18 26.5V16"
+                stroke="#FFFFFF"
+                stroke-width="2.9"
+                stroke-linecap="round"
+              />
+              <path
+                d="M18 16.5C18 12 14.5 9.8 11.8 10.6C11.4 14 14.2 16.8 18 16.5Z"
+                fill="#FFFFFF"
+              />
+              <path
+                d="M18 18.5C18 13.8 21.6 11.5 24.2 12.2C24.5 15.6 21.8 18.7 18 18.5Z"
+                fill="#FFFFFF"
+              />
+            </svg>
+            <span>HJ Academy</span>
+          </a>
+
+          <nav class="nav-pill" aria-label="Primary navigation" data-anim="nav">
+            <a class="nav-link" href="#home" data-i18n="nav.home">الرئيسية</a>
+            <a class="nav-link" href="#lessons" data-i18n="nav.lessons">الدروس</a>
+            <a class="nav-link" href="#courses" data-i18n="nav.courses">الكورسات</a>
+            <a class="nav-link" href="#about-us" data-i18n="nav.about">من نحن</a>
+          </nav>
+
+          <div class="nav-end">
+            <button
+              type="button"
+              class="lang-btn"
+              data-anim="nav"
+              data-toggle-lang
+              aria-label="Switch language to English"
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              class="join-btn"
+              data-anim="nav"
+              data-open-modal="join"
+              data-i18n="nav.join"
+            >
+              انضم إلينا
+            </button>
+          </div>
+        </header>
+
+        <!-- Centered Headline & Calls to Action -->
+        <section class="hero-copy" aria-label="Introduction">
+          <p class="hero-kicker" data-anim="kicker" data-i18n="hero.kicker">تعلّم. ابتكر. برمج.</p>
+          <h1 class="hero-headline">
+            <span class="hl-line" data-anim="headline-1" data-i18n="hero.hl1">مبرمجون صغار</span>
+            <span class="hl-line" data-anim="headline-2" data-i18n="hero.hl2">أفكار كبيرة</span>
+          </h1>
+          <p class="hero-subline" data-anim="subline" data-i18n-html="hero.subline">
+            اكتشف سحر الكمبيوتر والبرمجة!<br />
+            تعلّم من خلال مشاريع ممتعة وألعاب إبداعية<br />
+            ومغامرات شيّقة مصممة خصيصًا للطلاب والأطفال.
+          </p>
+          <div class="hero-actions">
+            <button
+              type="button"
+              class="pill-btn pill-primary"
+              data-anim="btn-1"
+              data-open-modal="join"
+              data-i18n="hero.ctaPrimary"
+            >
+              ابدأ التعلم
+            </button>
+            <button
+              type="button"
+              class="pill-btn pill-secondary"
+              data-anim="btn-2"
+              data-open-modal="preview"
+            >
+              <svg
+                class="play-tri-sm"
+                viewBox="0 0 18 20"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <path
+                  d="M3.5 2.4C2.1 1.6 0.4 2.6 0.4 4.2V15.8C0.4 17.4 2.1 18.4 3.5 17.6L15.2 11.8C16.7 11 16.7 9 15.2 8.2L3.5 2.4Z"
+                  fill="#FFFFFF"
+                />
+              </svg>
+              <span data-i18n="hero.ctaSecondary">شاهد المعاينة</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Learning Paths Cards -->
+        <section
+          id="learning-paths"
+          class="paths-section"
+          aria-labelledby="paths-heading"
+        >
+          <div class="paths-header">
+            <h2 id="paths-heading" class="paths-title" data-anim="paths-title" data-i18n="paths.title">
+              استكشف وتعلّم
+            </h2>
+            <a
+              href="#courses"
+              class="paths-link"
+              data-anim="paths-link"
+            >
+              <span data-i18n="paths.link">استكشف جميع الكورسات</span>
+              <span class="chev" aria-hidden="true">&lsaquo;</span>
+            </a>
+          </div>
+
+          <div class="cards-row">
+            <button
+              type="button"
+              class="path-card"
+              data-anim="card-1"
+              data-course="explorers"
+              aria-label="Explore Computer Explorers course"
+            >
+              <img
+                class="card-img"
+                src="/media/card-computer-explorers.jpg"
+                alt="A cheerful child sitting at a rounded pastel computer displaying glowing hardware components, circuits, and gears inside a sunlit garden studio"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="card-scrim" aria-hidden="true"></span>
+              <span class="card-play" aria-hidden="true">
+                <svg viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M5.5 3.1C3.2 1.8 0.5 3.4 0.5 6V24C0.5 26.6 3.2 28.2 5.5 26.9L24.5 17.9C26.9 16.7 26.9 13.3 24.5 12.1L5.5 3.1Z"
+                    fill="#FFFFFF"
+                  />
+                </svg>
+              </span>
+              <span class="card-label" data-i18n="card.explorers">مستكشفو الكمبيوتر</span>
+            </button>
+
+            <button
+              type="button"
+              class="path-card"
+              data-anim="card-2"
+              data-course="adventures"
+              aria-label="Explore Coding Adventures course"
+            >
+              <img
+                class="card-img"
+                src="/media/card-coding-adventures.jpg"
+                alt="Two joyful children and a friendly white-and-blue robot arranging colorful floating visual programming blocks on a sunny green hill"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="card-scrim" aria-hidden="true"></span>
+              <span class="card-play" aria-hidden="true">
+                <svg viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M5.5 3.1C3.2 1.8 0.5 3.4 0.5 6V24C0.5 26.6 3.2 28.2 5.5 26.9L24.5 17.9C26.9 16.7 26.9 13.3 24.5 12.1L5.5 3.1Z"
+                    fill="#FFFFFF"
+                  />
+                </svg>
+              </span>
+              <span class="card-label" data-i18n="card.adventures">مغامرات البرمجة</span>
+            </button>
+
+            <button
+              type="button"
+              class="path-card"
+              data-anim="card-3"
+              data-course="creators"
+              aria-label="Explore AI for Kids course"
+            >
+              <img
+                class="card-img"
+                src="/media/card-game-creators.jpg"
+                alt="A cheerful girl sitting on a sunlit meadow blanket exploring creative artificial intelligence tools, websites, designs, images, and presentations"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+              <span class="card-scrim" aria-hidden="true"></span>
+              <span class="card-play" aria-hidden="true">
+                <svg viewBox="0 0 28 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path
+                    d="M5.5 3.1C3.2 1.8 0.5 3.4 0.5 6V24C0.5 26.6 3.2 28.2 5.5 26.9L24.5 17.9C26.9 16.7 26.9 13.3 24.5 12.1L5.5 3.1Z"
+                    fill="#FFFFFF"
+                  />
+                </svg>
+              </span>
+              <span class="card-label" data-i18n="card.creators">استكشاف الذكاء الاصطناعي للأطفال</span>
+            </button>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- About Us Section -->
+    <section id="about-us" class="page-section about-section" aria-labelledby="about-heading">
+      <div class="section-inner about-grid">
+        <div>
+          <p class="section-eyebrow" data-i18n="about.eyebrow">من نحن</p>
+          <h2 id="about-heading" class="section-title" data-i18n="about.title">
+            حيث يتحوّل الطلاب الفضوليون إلى مبدعين واثقين
+          </h2>
+          <p class="section-lead" data-i18n="about.lead">
+            HJ Academy أكاديمية تعليمية متخصصة في علوم الكمبيوتر والبرمجة بقيادة الأستاذ سامح إدريس، هدفها جعل التكنولوجيا سهلة وشيّقة لطلاب المرحلة الإعدادية والثانوية. من خلال دروس مبسّطة ومشاريع عملية حقيقية، نحوّل المفاهيم الرقمية إلى مهارات يفهمها ويحبّها كل طالب.
+          </p>
+          <div class="about-highlights">
+            <div>
+              <p class="about-stat-title" data-i18n="about.h1Title">6 صفوف دراسية</p>
+              <p class="about-stat-desc" data-i18n="about.h1Desc">
+                دروس منظمة من الصف الأول الإعدادي وحتى الصف الثالث الثانوي.
+              </p>
+            </div>
+            <div>
+              <p class="about-stat-title" data-i18n="about.h2Title">تطبيق عملي</p>
+              <p class="about-stat-desc" data-i18n="about.h2Desc">
+                كل طالب ينفذ مواقع ويب وتصميمات وملفات أوفيس حقيقية بنفسه.
+              </p>
+            </div>
+            <div>
+              <p class="about-stat-title" data-i18n="about.h3Title">عربي وإنجليزي</p>
+              <p class="about-stat-desc" data-i18n="about.h3Desc">
+                شرح أساسي بالعربية الواضحة مع دعم كامل للغة الإنجليزية التقنية.
+              </p>
+            </div>
+          </div>
+          <div class="about-actions">
+            <button type="button" class="btn-solid-green" data-open-modal="portfolio" data-i18n="about.cta1">
+              أعمال المدرس
+            </button>
+            <button type="button" class="btn-soft-outline" data-open-modal="team" data-i18n="about.cta2">
+              تعرّف على المدرس
+            </button>
+          </div>
+        </div>
+        <div class="about-visual">
+          <img
+            src="/media/hero-plate.jpg"
+            alt="Two students and a friendly companion robot exploring colorful programming blocks on a sunlit meadow hill"
+            loading="lazy"
+            referrerpolicy="no-referrer"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Lessons Section (Preparatory & Secondary Grades) -->
+    <section id="lessons" class="page-section lessons-section" aria-labelledby="lessons-heading">
+      <div class="section-inner">
+        <div class="section-top">
+          <div>
+            <p class="section-eyebrow" data-i18n="lessons.eyebrow">الدروس حسب الصف</p>
+            <h2 id="lessons-heading" class="section-title" data-i18n="lessons.title">
+              دروس الكمبيوتر والبرمجة لكل المراحل
+            </h2>
+            <p class="section-lead" data-i18n="lessons.lead">
+              اختر الصف الدراسي لاستكشاف الدروس والشروحات المبسّطة والتدريبات العملية لطلاب الإعدادي والثانوي.
+            </p>
+          </div>
+          <div class="stage-filter" role="tablist" aria-label="Filter lessons by stage">
+            <button type="button" class="filter-btn is-active" data-stage-filter="all" role="tab" aria-selected="true" data-i18n="filter.all">
+              كل الصفوف
+            </button>
+            <button type="button" class="filter-btn" data-stage-filter="prep" role="tab" aria-selected="false" data-i18n="filter.prep">
+              الإعدادي
+            </button>
+            <button type="button" class="filter-btn" data-stage-filter="sec" role="tab" aria-selected="false" data-i18n="filter.sec">
+              الثانوي
+            </button>
+          </div>
+        </div>
+
+        <div class="grades-grid" id="grades-grid">
+          <button type="button" class="grade-card" data-stage="prep" data-grade="prep1">
+            <div class="grade-top">
+              <span class="grade-index accent-yellow" aria-hidden="true">7</span>
+              <span class="grade-icons" aria-hidden="true">
+                <img src="/icons/word.svg" alt="" width="24" height="24" />
+              </span>
+            </div>
+            <p class="grade-meta" data-i18n="g.prep1.meta">المرحلة الإعدادية &middot; الصف السابع</p>
+            <h3 class="grade-title" data-i18n="g.prep1.title">الصف الأول الإعدادي</h3>
+            <p class="grade-sub-ar" data-i18n="g.prep1.sub">1st Preparatory &middot; Grade 7</p>
+            <p class="grade-desc" data-i18n="g.prep1.desc">
+              أساسيات الكمبيوتر وأنظمة التشغيل وتنظيم الملفات والتصفح الآمن خطوة بخطوة.
+            </p>
+            <span class="card-action-link"><span data-i18n="action.viewLessons">عرض الدروس</span> <span class="chev" aria-hidden="true">&lsaquo;</span></span>
+          </button>
+
+          <button type="button" class="grade-card" data-stage="prep" data-grade="prep2">
+            <div class="grade-top">
+              <span class="grade-index accent-mint" aria-hidden="true">8</span>
+              <span class="grade-icons" aria-hidden="true">
+                <span class="topic-icon-badge is-ai" title="AI">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a3 3 0 0 0-3 3v12a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 9a2 2 0 0 1 2-2h2v10H7a2 2 0 0 1-2-2Z"/><path d="M15 7h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2Z"/></svg>
+                </span>
+                <img src="/icons/html5.svg" alt="" width="24" height="24" />
+                <img src="/icons/css3.svg" alt="" width="24" height="24" />
+              </span>
+            </div>
+            <p class="grade-meta" data-i18n="g.prep2.meta">المرحلة الإعدادية &middot; وحدتان &middot; 8 دروس</p>
+            <h3 class="grade-title" data-i18n="g.prep2.title">الصف الثاني الإعدادي</h3>
+            <p class="grade-sub-ar" data-i18n="g.prep2.sub">2nd Preparatory &middot; الترم الأول 2026/2027</p>
+            <p class="grade-desc" data-i18n="g.prep2.desc">
+              الذكاء الاصطناعي والبيانات الضخمة والأمن السيبراني، ثم تصميم وتنسيق مواقع الويب باستخدام HTML و CSS.
+            </p>
+            <div class="grade-units-preview">
+              <span class="grade-unit-line"><span class="grade-unit-dot" aria-hidden="true"></span><span data-i18n="g.prep2.u1">الوحدة 1: الذكاء الاصطناعي وحماية بياناتنا الرقمية</span></span>
+              <span class="grade-unit-line"><span class="grade-unit-dot is-alt" aria-hidden="true"></span><span data-i18n="g.prep2.u2">الوحدة 2: تصميم وإنشاء مواقع الويب</span></span>
+            </div>
+            <span class="card-action-link"><span data-i18n="action.viewIndex">عرض الفهرس والدروس</span> <span class="chev" aria-hidden="true">&lsaquo;</span></span>
+          </button>
+
+          <button type="button" class="grade-card" data-stage="prep" data-grade="prep3">
+            <div class="grade-top">
+              <span class="grade-index accent-purple" aria-hidden="true">9</span>
+              <span class="grade-icons" aria-hidden="true">
+                <img src="/icons/python.svg" alt="" width="24" height="24" />
+                <span class="topic-icon-badge is-ai" title="AI">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a3 3 0 0 0-3 3v12a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 9a2 2 0 0 1 2-2h2v10H7a2 2 0 0 1-2-2Z"/><path d="M15 7h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2Z"/></svg>
+                </span>
+                <span class="topic-icon-badge is-sec" title="Cybersecurity">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
+                </span>
+              </span>
+            </div>
+            <p class="grade-meta" data-i18n="g.prep3.meta">المرحلة الإعدادية &middot; وحدتان &middot; 9 دروس</p>
+            <h3 class="grade-title" data-i18n="g.prep3.title">الصف الثالث الإعدادي</h3>
+            <p class="grade-sub-ar" data-i18n="g.prep3.sub">3rd Preparatory &middot; الترم الأول 2026/2027</p>
+            <p class="grade-desc" data-i18n="g.prep3.desc">
+              التفكير الحاسوبي والخوارزميات والبرمجة بلغة Python، ثم نماذج الذكاء الاصطناعي والأمن السيبراني والتزييف العميق.
+            </p>
+            <div class="grade-units-preview">
+              <span class="grade-unit-line"><span class="grade-unit-dot" aria-hidden="true"></span><span data-i18n="g.prep3.u1">الوحدة 1: الذكاء الاصطناعي ولغات البرمجة</span></span>
+              <span class="grade-unit-line"><span class="grade-unit-dot is-alt" aria-hidden="true"></span><span data-i18n="g.prep3.u2">الوحدة 2: الذكاء الاصطناعي والأمن السيبراني</span></span>
+            </div>
+            <span class="card-action-link"><span data-i18n="action.viewIndex">عرض الفهرس والدروس</span> <span class="chev" aria-hidden="true">&lsaquo;</span></span>
+          </button>
+
+          <button type="button" class="grade-card" data-stage="sec" data-grade="sec1">
+            <div class="grade-top">
+              <span class="grade-index accent-mint" aria-hidden="true">10</span>
+              <span class="grade-icons" aria-hidden="true">
+                <img src="/icons/html5.svg" alt="" width="24" height="24" />
+                <img src="/icons/css3.svg" alt="" width="24" height="24" />
+              </span>
+            </div>
+            <p class="grade-meta" data-i18n="g.sec1.meta">المرحلة الثانوية &middot; الصف العاشر</p>
+            <h3 class="grade-title" data-i18n="g.sec1.title">الصف الأول الثانوي</h3>
+            <p class="grade-sub-ar" data-i18n="g.sec1.sub">1st Secondary &middot; Grade 10</p>
+            <p class="grade-desc" data-i18n="g.sec1.desc">
+              تقنيات الويب الأساسية وتصميم صفحات متكاملة باستخدام HTML و CSS ومشاريع دراسية منظمة.
+            </p>
+            <span class="card-action-link"><span data-i18n="action.viewLessons">عرض الدروس</span> <span class="chev" aria-hidden="true">&lsaquo;</span></span>
+          </button>
+
+          <button type="button" class="grade-card" data-stage="sec" data-grade="sec2">
+            <div class="grade-top">
+              <span class="grade-index accent-purple" aria-hidden="true">11</span>
+              <span class="grade-icons" aria-hidden="true">
+                <img src="/icons/javascript.svg" alt="" width="24" height="24" />
+                <img src="/icons/python.svg" alt="" width="24" height="24" />
+              </span>
+            </div>
+            <p class="grade-meta" data-i18n="g.sec2.meta">المرحلة الثانوية &middot; الصف الحادي عشر</p>
+            <h3 class="grade-title" data-i18n="g.sec2.title">الصف الثاني الثانوي</h3>
+            <p class="grade-sub-ar" data-i18n="g.sec2.sub">2nd Secondary &middot; Grade 11</p>
+            <p class="grade-desc" data-i18n="g.sec2.desc">
+              البرمجة التفاعلية للويب وأساسيات JavaScript و Python وتنظيم البيانات وبناء التطبيقات.
+            </p>
+            <span class="card-action-link"><span data-i18n="action.viewLessons">عرض الدروس</span> <span class="chev" aria-hidden="true">&lsaquo;</span></span>
+          </button>
+
+          <button type="button" class="grade-card" data-stage="sec" data-grade="sec3">
+            <div class="grade-top">
+              <span class="grade-index accent-yellow" aria-hidden="true">12</span>
+              <span class="grade-icons" aria-hidden="true">
+                <img src="/icons/wordpress.svg" alt="" width="24" height="24" />
+                <img src="/icons/excel.svg" alt="" width="24" height="24" />
+              </span>
+            </div>
+            <p class="grade-meta" data-i18n="g.sec3.meta">المرحلة الثانوية &middot; الصف الثاني عشر</p>
+            <h3 class="grade-title" data-i18n="g.sec3.title">الصف الثالث الثانوي</h3>
+            <p class="grade-sub-ar" data-i18n="g.sec3.sub">3rd Secondary &middot; Grade 12</p>
+            <p class="grade-desc" data-i18n="g.sec3.desc">
+              مشاريع التخرج في المواقع والعروض التقديمية والمراجعات النهائية وبناء معرض أعمال احترافي.
+            </p>
+            <span class="card-action-link"><span data-i18n="action.viewLessons">عرض الدروس</span> <span class="chev" aria-hidden="true">&lsaquo;</span></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Courses Section (3 Featured Practical Tracks) -->
+    <section id="courses" class="page-section courses-section" aria-labelledby="courses-heading">
+      <div class="section-inner">
+        <p class="section-eyebrow" data-i18n="courses.eyebrow">الكورسات المميزة</p>
+        <h2 id="courses-heading" class="section-title" data-i18n="courses.title">
+          كورسات عملية لمهارات المستقبل
+        </h2>
+        <p class="section-lead" data-i18n="courses.lead">
+          مسارات تدريبية تطبيقية تركّز على بناء مواقع الويب، كتابة الكود النظيف، وإتقان برامج الكمبيوتر الأساسية.
+        </p>
+
+        <div class="tools-strip" aria-label="Tools and languages you will learn">
+          <button type="button" class="tool-tile" data-course="office">
+            <img src="/icons/word.svg" alt="Microsoft Word icon" width="36" height="36" />
+            <span>Word</span>
+          </button>
+          <button type="button" class="tool-tile" data-course="office">
+            <img src="/icons/excel.svg" alt="Microsoft Excel icon" width="36" height="36" />
+            <span>Excel</span>
+          </button>
+          <button type="button" class="tool-tile" data-course="office">
+            <img src="/icons/powerpoint.svg" alt="Microsoft PowerPoint icon" width="36" height="36" />
+            <span>PowerPoint</span>
+          </button>
+          <button type="button" class="tool-tile" data-course="wordpress">
+            <img src="/icons/wordpress.svg" alt="WordPress icon" width="36" height="36" />
+            <span>WordPress</span>
+          </button>
+          <button type="button" class="tool-tile" data-course="webdev">
+            <img src="/icons/html5.svg" alt="HTML5 icon" width="36" height="36" />
+            <span>HTML5</span>
+          </button>
+          <button type="button" class="tool-tile" data-course="webdev">
+            <img src="/icons/css3.svg" alt="CSS3 icon" width="36" height="36" />
+            <span>CSS3</span>
+          </button>
+          <button type="button" class="tool-tile" data-course="webdev">
+            <img src="/icons/javascript.svg" alt="JavaScript icon" width="36" height="36" />
+            <span>JavaScript</span>
+          </button>
+          <button type="button" class="tool-tile" data-grade="prep3">
+            <img src="/icons/python.svg" alt="Python icon" width="36" height="36" />
+            <span>Python</span>
+          </button>
+        </div>
+
+        <div class="courses-grid">
+          <button type="button" class="course-card" data-course="wordpress">
+            <div class="course-thumb">
+              <img
+                src="/media/card-game-creators.jpg"
+                alt="Creative student designing visual website layouts and custom graphics on a tablet"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="course-body">
+              <div class="course-icons" aria-hidden="true">
+                <img src="/icons/wordpress.svg" alt="" width="28" height="28" />
+                <img src="/icons/html5.svg" alt="" width="28" height="28" />
+                <img src="/icons/css3.svg" alt="" width="28" height="28" />
+              </div>
+              <p class="course-meta" data-i18n="c.wp.meta">الكورس 1 &middot; تصميم وبناء المواقع</p>
+              <h3 class="course-title" data-i18n="c.wp.title">بناء المواقع باستخدام WordPress والتصميمات</h3>
+              <p class="course-desc" data-i18n="c.wp.desc">
+                تعلّم كيفية بناء موقع ووردبريس متكامل من الصفر، مع عمل التصميمات والبنرات والصور الاحترافية الخاصة بموقعك.
+              </p>
+              <span class="card-action-link"><span data-i18n="action.viewSyllabus">عرض المحتوى</span> <span class="chev" aria-hidden="true">&lsaquo;</span></span>
+            </div>
+          </button>
+
+          <button type="button" class="course-card" data-course="webdev">
+            <div class="course-thumb">
+              <img
+                src="/media/card-coding-adventures.jpg"
+                alt="Students collaborating on colorful coding logic blocks with a friendly companion robot"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="course-body">
+              <div class="course-icons" aria-hidden="true">
+                <img src="/icons/html5.svg" alt="" width="28" height="28" />
+                <img src="/icons/css3.svg" alt="" width="28" height="28" />
+                <img src="/icons/javascript.svg" alt="" width="28" height="28" />
+              </div>
+              <p class="course-meta" data-i18n="c.web.meta">الكورس 2 &middot; تطوير واجهات الويب</p>
+              <h3 class="course-title" data-i18n="c.web.title">كورس HTML و CSS و JavaScript</h3>
+              <p class="course-desc" data-i18n="c.web.desc">
+                اصنع صفحات ويب تفاعلية باستخدام اللغات الأساسية: هيكل HTML، تنسيق CSS العصري، وتفاعل JavaScript والمشاريع الصغيرة.
+              </p>
+              <span class="card-action-link"><span data-i18n="action.viewSyllabus">عرض المحتوى</span> <span class="chev" aria-hidden="true">&lsaquo;</span></span>
+            </div>
+          </button>
+
+          <button type="button" class="course-card" data-course="office">
+            <div class="course-thumb">
+              <img
+                src="/media/card-computer-explorers.jpg"
+                alt="Student practicing computer skills at a bright sunlit desk with a desktop monitor"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div class="course-body">
+              <div class="course-icons" aria-hidden="true">
+                <img src="/icons/word.svg" alt="" width="28" height="28" />
+                <img src="/icons/excel.svg" alt="" width="28" height="28" />
+                <img src="/icons/powerpoint.svg" alt="" width="28" height="28" />
+              </div>
+              <p class="course-meta" data-i18n="c.off.meta">الكورس 3 &middot; أساسيات الكمبيوتر</p>
+              <h3 class="course-title" data-i18n="c.off.title">Word و Excel و PowerPoint</h3>
+              <p class="course-desc" data-i18n="c.off.desc">
+                إتقان أساسيات الكمبيوتر والبرامج المكتبية: Word للتقارير، Excel للمعادلات والرسوم البيانية، و PowerPoint للعروض الاحترافية.
+              </p>
+              <span class="card-action-link"><span data-i18n="action.viewSyllabus">عرض المحتوى</span> <span class="chev" aria-hidden="true">&lsaquo;</span></span>
+            </div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <footer id="our-team" class="site-footer">
+      <div class="footer-brand">HJ Academy</div>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#home" data-i18n="nav.home">الرئيسية</a>
+        <a href="#about-us" data-i18n="nav.about">من نحن</a>
+        <a href="#lessons" data-i18n="nav.lessons">الدروس</a>
+        <a href="#courses" data-i18n="nav.courses">الكورسات</a>
+        <a href="#join" data-open-modal="join" data-i18n="nav.join">انضم إلينا</a>
+        <button type="button" class="footer-lang-btn" data-toggle-lang>English</button>
+      </nav>
+      <div class="footer-copy" data-i18n="footer.copy">HJ Academy · إشراف وتدريس أ. سامح إدريس · عربي وإنجليزي</div>
+    </footer>
+
+    <!-- Shared Interactive Modal -->
+    <div id="modal-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+      <div class="modal-dialog">
+        <button type="button" class="modal-close" id="modal-close" aria-label="Close dialog">&times;</button>
+        <div id="modal-content"></div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        "use strict";
+
+        const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        const video = document.getElementById("scene-video");
+
+        if (reducedMotion && video) {
+          video.pause();
+          video.removeAttribute("autoplay");
+          video.style.display = "none";
+        }
+
+        // Single Web Animations API entrance timeline, run once
+        function runEntranceTimeline() {
+          if (reducedMotion || typeof Element.prototype.animate !== "function") {
+            return;
+          }
+
+          const navItems = document.querySelectorAll('[data-anim="nav"]');
+          navItems.forEach((el, idx) => {
+            el.animate(
+              [
+                { opacity: 0, transform: "translateY(-18px)", filter: "blur(6px)" },
+                { opacity: 1, transform: "translateY(0)", filter: "blur(0px)" }
+              ],
+              {
+                duration: 720,
+                delay: idx * 70,
+                easing: "cubic-bezier(0.22, 1, 0.36, 1)",
+                fill: "backwards"
+              }
+            );
+          });
+
+          const kicker = document.querySelector('[data-anim="kicker"]');
+          if (kicker) {
+            kicker.animate(
+              [
+                { opacity: 0, transform: "translateY(12px)", filter: "blur(10px)" },
+                { opacity: 1, transform: "translateY(0)", filter: "blur(0px)" }
+              ],
+              {
+                duration: 700,
+                delay: 140,
+                easing: "cubic-bezier(0.22, 1, 0.36, 1)",
+                fill: "backwards"
+              }
+            );
+          }
+
+          // Headline lines spring up out of a blur, 0.16s apart
+          const hl1 = document.querySelector('[data-anim="headline-1"]');
+          const hl2 = document.querySelector('[data-anim="headline-2"]');
+          [hl1, hl2].forEach((el, idx) => {
+            if (!el) return;
+            el.animate(
+              [
+                { opacity: 0, transform: "translateY(34px) scale(0.95)", filter: "blur(14px)" },
+                { opacity: 1, transform: "translateY(-4px) scale(1.015)", filter: "blur(0px)", offset: 0.72 },
+                { opacity: 1, transform: "translateY(0) scale(1)", filter: "blur(0px)" }
+              ],
+              {
+                duration: 840,
+                delay: 260 + idx * 160,
+                easing: "cubic-bezier(0.2, 1.08, 0.36, 1)",
+                fill: "backwards"
+              }
+            );
+          });
+
+          const riseSequence = [
+            { sel: '[data-anim="subline"]', delay: 600, dur: 660, y: 20, preserveCenter: true },
+            { sel: '[data-anim="btn-1"]', delay: 740, dur: 620, y: 22, preserveCenter: false },
+            { sel: '[data-anim="btn-2"]', delay: 840, dur: 620, y: 22, preserveCenter: false },
+            { sel: '[data-anim="paths-title"]', delay: 940, dur: 600, y: 20, preserveCenter: false },
+            { sel: '[data-anim="paths-link"]', delay: 1000, dur: 600, y: 20, preserveCenter: false },
+            { sel: '[data-anim="card-1"]', delay: 1060, dur: 680, y: 28, preserveCenter: false },
+            { sel: '[data-anim="card-2"]', delay: 1180, dur: 680, y: 28, preserveCenter: false },
+            { sel: '[data-anim="card-3"]', delay: 1300, dur: 680, y: 28, preserveCenter: false }
+          ];
+
+          const isMobile = window.matchMedia("(max-width: 820px)").matches;
+          riseSequence.forEach(({ sel, delay, dur, y, preserveCenter }) => {
+            const el = document.querySelector(sel);
+            if (!el) return;
+            const base = preserveCenter && !isMobile ? "translateX(-50%) " : "";
+            el.animate(
+              [
+                { opacity: 0, transform: `${base}translateY(${y}px)`, filter: "blur(6px)" },
+                { opacity: 1, transform: `${base}translateY(0)`, filter: "blur(0px)" }
+              ],
+              {
+                duration: dur,
+                delay,
+                easing: "cubic-bezier(0.22, 1, 0.36, 1)",
+                fill: "backwards"
+              }
+            );
+          });
+        }
+
+        if (document.fonts && document.fonts.ready) {
+          document.fonts.ready.then(runEntranceTimeline);
+        } else {
+          window.addEventListener("load", runEntranceTimeline, { once: true });
+        }
+
+        // ===== Complete Bilingual Dictionary (Arabic Primary + English Secondary) =====
+        const i18n = {
+          ar: {
+            pageTitle: "HJ Academy — أكاديمية البرمجة وعلوم الكمبيوتر",
+            pageDesc:
+              "اكتشف عالم الكمبيوتر والبرمجة مع HJ Academy بقيادة الأستاذ سامح إدريس! دروس تفاعلية، مشاريع ممتعة، وكورسات عملية للطلاب من الصف الأول الإعدادي حتى الثالث الثانوي.",
+            toggleShort: "EN",
+            toggleLong: "English",
+            toggleAria: "التبديل إلى اللغة الإنجليزية",
+            chev: "‹",
+            "nav.home": "الرئيسية",
+            "nav.lessons": "الدروس",
+            "nav.courses": "الكورسات",
+            "nav.about": "من نحن",
+            "nav.join": "انضم إلينا",
+            "hero.kicker": "تعلّم. ابتكر. برمج.",
+            "hero.hl1": "مبرمجون صغار",
+            "hero.hl2": "أفكار كبيرة",
+            "hero.subline":
+              "اكتشف سحر الكمبيوتر والبرمجة!<br />تعلّم من خلال مشاريع ممتعة وألعاب إبداعية<br />ومغامرات شيّقة مصممة خصيصًا للطلاب والأطفال.",
+            "hero.ctaPrimary": "ابدأ التعلم",
+            "hero.ctaSecondary": "شاهد المعاينة",
+            "paths.title": "استكشف وتعلّم",
+            "paths.link": "استكشف جميع الكورسات",
+            "card.explorers": "مستكشفو الكمبيوتر",
+            "card.adventures": "مغامرات البرمجة",
+            "card.creators": "استكشاف الذكاء الاصطناعي للأطفال",
+            "about.eyebrow": "من نحن",
+            "about.title": "حيث يتحوّل الطلاب الفضوليون إلى مبدعين واثقين",
+            "about.lead":
+              "HJ Academy أكاديمية تعليمية متخصصة في علوم الكمبيوتر والبرمجة بقيادة الأستاذ سامح إدريس، هدفها جعل التكنولوجيا سهلة وشيّقة لطلاب المرحلة الإعدادية والثانوية. من خلال دروس مبسّطة ومشاريع عملية حقيقية، نحوّل المفاهيم الرقمية إلى مهارات يفهمها ويحبّها كل طالب.",
+            "about.h1Title": "6 صفوف دراسية",
+            "about.h1Desc": "دروس منظمة من الصف الأول الإعدادي وحتى الصف الثالث الثانوي.",
+            "about.h2Title": "تطبيق عملي",
+            "about.h2Desc": "كل طالب ينفذ مواقع ويب وتصميمات وملفات أوفيس حقيقية بنفسه.",
+            "about.h3Title": "عربي وإنجليزي",
+            "about.h3Desc": "شرح أساسي بالعربية الواضحة مع دعم كامل للغة الإنجليزية التقنية.",
+            "about.cta1": "أعمال المدرس",
+            "about.cta2": "تعرّف على المدرس",
+            "lessons.eyebrow": "الدروس حسب الصف",
+            "lessons.title": "دروس الكمبيوتر والبرمجة لكل المراحل",
+            "lessons.lead":
+              "اختر الصف الدراسي لاستكشاف الدروس والشروحات المبسّطة والتدريبات العملية لطلاب الإعدادي والثانوي.",
+            "filter.all": "كل الصفوف",
+            "filter.prep": "الإعدادي",
+            "filter.sec": "الثانوي",
+            "action.viewLessons": "عرض الدروس",
+            "action.viewIndex": "عرض الفهرس والدروس",
+            "action.viewSyllabus": "عرض المحتوى",
+            "g.prep1.meta": "المرحلة الإعدادية · الصف السابع",
+            "g.prep1.title": "الصف الأول الإعدادي",
+            "g.prep1.sub": "1st Preparatory · Grade 7",
+            "g.prep1.desc": "أساسيات الكمبيوتر وأنظمة التشغيل وتنظيم الملفات والتصفح الآمن خطوة بخطوة.",
+            "g.prep2.meta": "المرحلة الإعدادية · وحدتان · 8 دروس",
+            "g.prep2.title": "الصف الثاني الإعدادي",
+            "g.prep2.sub": "2nd Preparatory · الترم الأول 2026/2027",
+            "g.prep2.desc": "الذكاء الاصطناعي والبيانات الضخمة والأمن السيبراني، ثم تصميم وتنسيق مواقع الويب باستخدام HTML و CSS.",
+            "g.prep2.u1": "الوحدة 1: الذكاء الاصطناعي وحماية بياناتنا الرقمية",
+            "g.prep2.u2": "الوحدة 2: تصميم وإنشاء مواقع الويب",
+            "g.prep3.meta": "المرحلة الإعدادية · وحدتان · 9 دروس",
+            "g.prep3.title": "الصف الثالث الإعدادي",
+            "g.prep3.sub": "3rd Preparatory · الترم الأول 2026/2027",
+            "g.prep3.desc": "التفكير الحاسوبي والخوارزميات والبرمجة بلغة Python، ثم نماذج الذكاء الاصطناعي والأمن السيبراني والتزييف العميق.",
+            "g.prep3.u1": "الوحدة 1: الذكاء الاصطناعي ولغات البرمجة",
+            "g.prep3.u2": "الوحدة 2: الذكاء الاصطناعي والأمن السيبراني",
+            "g.sec1.meta": "المرحلة الثانوية · الصف العاشر",
+            "g.sec1.title": "الصف الأول الثانوي",
+            "g.sec1.sub": "1st Secondary · Grade 10",
+            "g.sec1.desc": "تقنيات الويب الأساسية وتصميم صفحات متكاملة باستخدام HTML و CSS ومشاريع دراسية منظمة.",
+            "g.sec2.meta": "المرحلة الثانوية · الصف الحادي عشر",
+            "g.sec2.title": "الصف الثاني الثانوي",
+            "g.sec2.sub": "2nd Secondary · Grade 11",
+            "g.sec2.desc": "البرمجة التفاعلية للويب وأساسيات JavaScript و Python وتنظيم البيانات وبناء التطبيقات.",
+            "g.sec3.meta": "المرحلة الثانوية · الصف الثاني عشر",
+            "g.sec3.title": "الصف الثالث الثانوي",
+            "g.sec3.sub": "3rd Secondary · Grade 12",
+            "g.sec3.desc": "مشاريع التخرج في المواقع والعروض التقديمية والمراجعات النهائية وبناء معرض أعمال احترافي.",
+            "courses.eyebrow": "الكورسات المميزة",
+            "courses.title": "كورسات عملية لمهارات المستقبل",
+            "courses.lead":
+              "مسارات تدريبية تطبيقية تركّز على بناء مواقع الويب، كتابة الكود النظيف، وإتقان برامج الكمبيوتر الأساسية.",
+            "c.wp.meta": "الكورس 1 · تصميم وبناء المواقع",
+            "c.wp.title": "بناء المواقع باستخدام WordPress والتصميمات",
+            "c.wp.desc":
+              "تعلّم كيفية بناء موقع ووردبريس متكامل من الصفر، مع عمل التصميمات والبنرات والصور الاحترافية الخاصة بموقعك.",
+            "c.web.meta": "الكورس 2 · تطوير واجهات الويب",
+            "c.web.title": "كورس HTML و CSS و JavaScript",
+            "c.web.desc":
+              "اصنع صفحات ويب تفاعلية باستخدام اللغات الأساسية: هيكل HTML، تنسيق CSS العصري، وتفاعل JavaScript والمشاريع الصغيرة.",
+            "c.off.meta": "الكورس 3 · أساسيات الكمبيوتر",
+            "c.off.title": "Word و Excel و PowerPoint",
+            "c.off.desc":
+              "إتقان أساسيات الكمبيوتر والبرامج المكتبية: Word للتقارير، Excel للمعادلات والرسوم البيانية، و PowerPoint للعروض الاحترافية.",
+            "footer.copy": "HJ Academy · إشراف وتدريس أ. سامح إدريس · عربي وإنجليزي"
+          },
+          en: {
+            pageTitle: "HJ Academy — Coding & Computer Science Academy",
+            pageDesc:
+              "Discover the magic of computers and coding with HJ Academy led by Sameh Edris! Fun projects, school lessons, and practical courses for preparatory and secondary students.",
+            toggleShort: "عربي",
+            toggleLong: "العربية",
+            toggleAria: "Switch language to Arabic",
+            chev: "›",
+            "nav.home": "Home",
+            "nav.lessons": "Lessons",
+            "nav.courses": "Courses",
+            "nav.about": "About Us",
+            "nav.join": "Join us",
+            "hero.kicker": "LEARN. CREATE. CODE.",
+            "hero.hl1": "LITTLE CODERS",
+            "hero.hl2": "BIG IDEAS",
+            "hero.subline":
+              "Discover the magic of computers and coding!<br />Learn through fun projects, creative games,<br />and exciting adventures made just for kids.",
+            "hero.ctaPrimary": "Start Learning",
+            "hero.ctaSecondary": "Watch Preview",
+            "paths.title": "EXPLORE & LEARN",
+            "paths.link": "explore all courses",
+            "card.explorers": "Computer Explorers",
+            "card.adventures": "Coding Adventures",
+            "card.creators": "Exploring AI for Kids",
+            "about.eyebrow": "About Us",
+            "about.title": "Where Curious Students Become Confident Creators",
+            "about.lead":
+              "HJ Academy is a friendly computer science and coding academy led by Sameh Edris, designed to make technology clear, creative, and exciting for students from preparatory through secondary school. Through guided lessons and real hands-on projects, we turn complex digital concepts into skills every learner can understand and enjoy.",
+            "about.h1Title": "6 School Grades",
+            "about.h1Desc": "Structured curriculum lessons from 1st Preparatory through 3rd Secondary.",
+            "about.h2Title": "Project First",
+            "about.h2Desc": "Every student builds real websites, visual designs, and office documents.",
+            "about.h3Title": "Arabic & English",
+            "about.h3Desc": "Primary Arabic explanations paired with full English technical fluency.",
+            "about.cta1": "Instructor's Work",
+            "about.cta2": "Meet the Instructor",
+            "lessons.eyebrow": "Lessons by Grade",
+            "lessons.title": "School Lessons for Every Stage",
+            "lessons.lead":
+              "Choose a grade level to explore focused computer science lessons, visual explanations, and guided practice built for preparatory and secondary students.",
+            "filter.all": "All Grades",
+            "filter.prep": "Preparatory",
+            "filter.sec": "Secondary",
+            "action.viewLessons": "View lessons",
+            "action.viewIndex": "View index & lessons",
+            "action.viewSyllabus": "View syllabus",
+            "g.prep1.meta": "Preparatory · Grade 7",
+            "g.prep1.title": "1st Preparatory",
+            "g.prep1.sub": "الصف الأول الإعدادي",
+            "g.prep1.desc":
+              "Computer fundamentals, operating systems, file organization, and safe digital habits explained step by step.",
+            "g.prep2.meta": "Preparatory · 2 Units · 8 Lessons",
+            "g.prep2.title": "2nd Preparatory",
+            "g.prep2.sub": "الصف الثاني الإعدادي · Term 1 (2026/2027)",
+            "g.prep2.desc":
+              "AI, smart systems, cybersecurity, and big data, followed by website UI/UX design and HTML & CSS creation.",
+            "g.prep2.u1": "Unit 1: Artificial Intelligence & Protecting Digital Data",
+            "g.prep2.u2": "Unit 2: Website Design and Creation",
+            "g.prep3.meta": "Preparatory · 2 Units · 9 Lessons",
+            "g.prep3.title": "3rd Preparatory",
+            "g.prep3.sub": "الصف الثالث الإعدادي · Term 1 (2026/2027)",
+            "g.prep3.desc":
+              "Computational thinking, AI algorithms, and Python programming, plus AI prediction models, cyber awareness, and deepfake detection.",
+            "g.prep3.u1": "Unit 1: Artificial Intelligence & Programming Languages",
+            "g.prep3.u2": "Unit 2: Artificial Intelligence & Cybersecurity",
+            "g.sec1.meta": "Secondary · Grade 10",
+            "g.sec1.title": "1st Secondary",
+            "g.sec1.sub": "الصف الأول الثانوي",
+            "g.sec1.desc":
+              "Core web technologies, clean HTML and CSS layouts, digital tools, and building structured multi-section school projects.",
+            "g.sec2.meta": "Secondary · Grade 11",
+            "g.sec2.title": "2nd Secondary",
+            "g.sec2.sub": "الصف الثاني الثانوي",
+            "g.sec2.desc":
+              "Interactive web programming, JavaScript and Python fundamentals, organized data workflows, and modern application thinking.",
+            "g.sec3.meta": "Secondary · Grade 12",
+            "g.sec3.title": "3rd Secondary",
+            "g.sec3.sub": "الصف الثالث الثانوي",
+            "g.sec3.desc":
+              "Capstone website building, professional presentation polish, exam-ready review sessions, and practical digital portfolios.",
+            "courses.eyebrow": "Featured Courses",
+            "courses.title": "Practical Courses for Real-World Skills",
+            "courses.lead":
+              "Hands-on training tracks built around creating complete websites, writing clean code, and mastering everyday computer productivity tools.",
+            "c.wp.meta": "Course 1 · Web & Visual Design",
+            "c.wp.title": "WordPress Website Building & Design",
+            "c.wp.desc":
+              "Learn how to build complete, responsive WordPress websites from scratch and create custom page designs, banners, and visual graphics tailored to your site.",
+            "c.web.meta": "Course 2 · Front-End Coding",
+            "c.web.title": "HTML, CSS & JavaScript",
+            "c.web.desc":
+              "Build interactive web pages using core web languages—from semantic HTML structure and stylish CSS layouts to dynamic JavaScript features and mini apps.",
+            "c.off.meta": "Course 3 · Computer Basics",
+            "c.off.title": "Word, Excel & PowerPoint",
+            "c.off.desc":
+              "Master essential computer fundamentals with Microsoft Word for clean reports, Excel for formulas and charts, and PowerPoint for standout presentations.",
+            "footer.copy": "HJ Academy · Taught by Sameh Edris · Arabic & English"
+          }
+        };
+
+        // Localized Course & Grade Modal Data
+        const courses = {
+          explorers: {
+            image: "/media/card-computer-explorers.jpg",
+            alt: "Child learning computer basics and Microsoft Office tools in a sunny workshop",
+            icons: ["/icons/word.svg", "/icons/excel.svg", "/icons/powerpoint.svg"],
+            ar: {
+              title: "مستكشفو الكمبيوتر",
+              meta: "الأساسيات · Word و Excel و PowerPoint · مناسب للمبتدئين",
+              desc: "تعلّم أساسيات الكمبيوتر خطوة بخطوة مع إتقان برامج Word و Excel و PowerPoint والمهارات اليومية اللازمة لكل طالب.",
+              modules: [
+                "أساسيات الكمبيوتر: مكونات الجهاز، نظام التشغيل، تنظيم الملفات والمجلدات، والكتابة الصحيحة",
+                "Microsoft Word: كتابة وتنسيق المستندات والأبحاث وإضافة الجداول والصور بشكل احترافي",
+                "Microsoft Excel: الجداول المنظمة، الحسابات والمعادلات الأساسية، والرسوم البيانية البسيطة",
+                "Microsoft PowerPoint: تصميم عروض تقديمية جذابة ومرتبة باستخدام الشرائح والحركات"
+              ]
+            },
+            en: {
+              title: "Computer Explorers",
+              meta: "Essentials · Word, Excel & PowerPoint · Beginner friendly",
+              desc: "Learn computer fundamentals step by step alongside Microsoft Word, Excel, PowerPoint, and everyday digital skills every student needs.",
+              modules: [
+                "Computer Basics: Hardware parts, operating systems, file & folder organization, and typing essentials",
+                "Microsoft Word: Formatting clean documents, reports, tables, and images",
+                "Microsoft Excel: Structured tables, basic formulas, and simple charts",
+                "Microsoft PowerPoint: Building clear, engaging slide presentations and transitions"
+              ]
+            }
+          },
+          adventures: {
+            image: "/media/card-coding-adventures.jpg",
+            alt: "Two kids and a small robot learning Python programming on a sunny hill",
+            icons: ["/icons/python.svg"],
+            ar: {
+              title: "مغامرات البرمجة",
+              meta: "برمجة بلغة Python · تطبيقات عملية · خطوة بخطوة",
+              desc: "انطلق في مغامرات البرمجة باستخدام لغة Python لتعلّم التفكير المنطقي وكتابة برامج حقيقية وممتعة بأسلوب بسيط وواضح.",
+              modules: [
+                "البداية مع Python: المتغيرات، أنواع البيانات، المدخلات والمخرجات (input و print)",
+                "اتخاذ القرار والتكرار: الجمل الشرطية (if / else) والحلقات التكرارية (for / while)",
+                "تنظيم الكود: القوائم (Lists)، النصوص (Strings)، والدوال (Functions) وبناء مشاريع صغيرة"
+              ]
+            },
+            en: {
+              title: "Coding Adventures",
+              meta: "Python Programming · Hands-on projects · Step by step",
+              desc: "Jump into coding adventures with Python to build logical thinking and write real, fun programs clearly from scratch.",
+              modules: [
+                "Getting Started with Python: Variables, data types, input & print basics",
+                "Decisions & Loops: Using if / else conditions and for / while loops",
+                "Structuring Code: Working with Lists, Strings, Functions, and fun mini-projects"
+              ]
+            }
+          },
+          creators: {
+            image: "/media/card-game-creators.jpg",
+            alt: "Child exploring creative AI tools for websites, designs, images, and presentations",
+            icons: ["topic:ai", "topic:uiux", "/icons/powerpoint.svg"],
+            ar: {
+              title: "استكشاف الذكاء الاصطناعي للأطفال",
+              meta: "أدوات الذكاء الاصطناعي · إبداع وتصميم · مشاريع احترافية",
+              desc: "تعرّف على مختلف أدوات الذكاء الاصطناعي واستخدمها بطريقة ذكية وآمنة لصناعة المواقع والتصميمات والصور والعروض التقديمية باحترافية.",
+              modules: [
+                "التعرّف على أدوات الذكاء الاصطناعي المختلفة وكيفية كتابة أوامر (Prompts) ذكية وواضحة",
+                "صناعة المواقع الإلكترونية والتصميمات الإبداعية بمساعدة الذكاء الاصطناعي",
+                "صناعة الصور والمرئيات الجذابة وتوظيفها بشكل صحيح في المشاريع",
+                "صناعة العروض التقديمية بطريقة احترافية ومبتكرة تناسب المدرسة والمشاريع"
+              ]
+            },
+            en: {
+              title: "Exploring AI for Kids",
+              meta: "AI Tools · Creative design · Professional projects",
+              desc: "Explore modern AI tools safely and creatively to build websites, designs, images, and professional presentations.",
+              modules: [
+                "Discovering AI Tools: How different AI tools work and writing clear, smart prompts",
+                "Creating Websites & Designs: Turning ideas into real web pages and visual designs with AI",
+                "Generating Images: Crafting crisp, creative visuals tailored to each project",
+                "Building Presentations: Producing polished, professional slide decks with AI assistance"
+              ]
+            }
+          },
+          wordpress: {
+            image: "/media/card-game-creators.jpg",
+            alt: "Student creating custom website designs and visual graphics",
+            icons: ["/icons/wordpress.svg", "/icons/html5.svg", "/icons/css3.svg"],
+            ar: {
+              title: "بناء المواقع باستخدام WordPress والتصميمات",
+              meta: "الكورس 1 · 10 دروس عملية · لا يشترط خبرة مسبقة",
+              desc: "انتقل من الصفر إلى موقع ووردبريس متكامل مع عمل التصميمات والبنرات والصور الاحترافية الخاصة بموقعك وتجهيزه للعمل على كل الشاشات.",
+              modules: [
+                "إعداد WordPress واختيار القوالب وتنسيق الصفحات باحترافية",
+                "تصميم البنرات والأيقونات والصور المخصصة لهوية موقعك",
+                "إنشاء القوائم ونماذج التواصل وتوافق الموبايل والنشر أونلاين"
+              ]
+            },
+            en: {
+              title: "WordPress Website Building & Design",
+              meta: "Course 1 · 10 guided lessons · No prior coding needed",
+              desc: "Go from a blank screen to a polished WordPress website complete with custom-designed graphics, hero images, menus, and responsive pages.",
+              modules: [
+                "WordPress Setup, Themes & Clean Page Layouts",
+                "Designing Custom Banners, Icons & Images for Your Brand",
+                "Navigation, Contact Forms, Mobile Polish & Publishing Live"
+              ]
+            }
+          },
+          webdev: {
+            image: "/media/card-coding-adventures.jpg",
+            alt: "Students building interactive code projects together",
+            icons: ["/icons/html5.svg", "/icons/css3.svg", "/icons/javascript.svg"],
+            ar: {
+              title: "كورس HTML و CSS و JavaScript",
+              meta: "الكورس 2 · 14 مشروعًا عمليًا · تطوير واجهات الويب",
+              desc: "تعلّم اللغات الثلاث الأساسية لبناء الويب الحديث من خلال تصميم صفحات حقيقية وتنسيقات متجاوبة وميزات تفاعلية ممتعة.",
+              modules: [
+                "هيكلة HTML5: العناوين، الصور، الروابط، الجداول والنماذج",
+                "تنسيق CSS العصري: الألوان، الخطوط، Flexbox و Grid والتجاوب",
+                "لغة JavaScript: الأحداث، التفاعل مع الصفحة، الحركة والتطبيقات الصغيرة"
+              ]
+            },
+            en: {
+              title: "HTML, CSS & JavaScript",
+              meta: "Course 2 · 14 hands-on projects · Core web development",
+              desc: "Learn the three essential languages of the modern web by crafting real pages, responsive styles, and playful interactive features.",
+              modules: [
+                "HTML5 Structure: Semantic headings, media, links, and forms",
+                "Modern CSS: Colors, typography, Flexbox, Grid, and responsive layouts",
+                "Vanilla JavaScript: Events, DOM updates, animations, and mini apps"
+              ]
+            }
+          },
+          office: {
+            image: "/media/card-computer-explorers.jpg",
+            alt: "Student practicing office productivity tools at a sunlit desk",
+            icons: ["/icons/word.svg", "/icons/excel.svg", "/icons/powerpoint.svg"],
+            ar: {
+              title: "أساسيات الكمبيوتر: Word و Excel و PowerPoint",
+              meta: "الكورس 3 · 10 دروس تطبيقية · مهارات الكمبيوتر الأساسية",
+              desc: "اكتسب ثقة كاملة في استخدام برامج الكمبيوتر الأساسية لإعداد التقارير والجداول الحسابية والعروض التقديمية باحتراف.",
+              modules: [
+                "برنامج Word: تنسيق المستندات، الجداول، الترويسات والتقارير المنظمة",
+                "برنامج Excel: الجداول الحسابية، المعادلات، الفرز والرسوم البيانية",
+                "برنامج PowerPoint: تصميم الشرائح، السرد البصري والانتقالات الجذابة"
+              ]
+            },
+            en: {
+              title: "Word, Excel & PowerPoint",
+              meta: "Course 3 · 10 practical lessons · Computer basics",
+              desc: "Build confident everyday computer skills for school assignments, organized spreadsheets, and clear visual presentations.",
+              modules: [
+                "Microsoft Word: Document formatting, tables, headers, and polished reports",
+                "Microsoft Excel: Spreadsheets, smart formulas, sorting, and clean charts",
+                "Microsoft PowerPoint: Slide layouts, visual storytelling, and smooth transitions"
+              ]
+            }
+          }
+        };
+
+        const grades = {
+          prep1: {
+            icons: ["/icons/word.svg"],
+            ar: {
+              title: "الصف الأول الإعدادي",
+              sub: "1st Preparatory · Grade 7",
+              meta: "المرحلة الإعدادية · الصف السابع",
+              desc: "بداية ممتعة لفهم مكونات الكمبيوتر وتنظيم الملفات والتعامل الآمن مع الإنترنت.",
+              modules: [
+                "أساسيات الهاردوير والسوفتوير: وحدات الإدخال والإخراج والتخزين",
+                "أنظمة التشغيل وتنظيم الملفات والمجلدات",
+                "المواطنة الرقمية والتصفح الآمن والتدريبات العملية"
+              ]
+            },
+            en: {
+              title: "1st Preparatory",
+              sub: "الصف الأول الإعدادي",
+              meta: "Preparatory Stage · Grade 7",
+              desc: "A friendly starting point covering how computers work, managing files cleanly, and navigating the digital world safely.",
+              modules: [
+                "Hardware & Software Essentials: Input, output, and storage units",
+                "Operating Systems & Smart File Organization",
+                "Digital Citizenship, Safe Browsing & Practical Exercises"
+              ]
+            }
+          },
+          prep2: {
+            icons: ["topic:ai", "/icons/html5.svg", "/icons/css3.svg"],
+            refPdf: "/assets/aistudio/ICT_ARABIC_Prp2_TR1_4ee3f82d.pdf",
+            ar: {
+              title: "الصف الثاني الإعدادي",
+              sub: "2nd Preparatory · الفصل الدراسي الأول 2026/2027",
+              meta: "المرحلة الإعدادية · وحدتان · 8 دروس",
+              desc: "عناوين الفهرس الرسمية لكتاب الكمبيوتر وتكنولوجيا المعلومات والاتصالات — الصف الثاني الإعدادي (الترم الأول).",
+              refLabel: "الكتاب الرسمي (PDF — 93 صفحة)",
+              units: [
+                {
+                  title: "الوحدة الأولى: الذكاء الاصطناعي وحماية بياناتنا الرقمية",
+                  page: "ص 4",
+                  lessons: [
+                    { title: "الدرس الأول: الأنظمة الذكية وتأثيرها على التغيرات المناخية", page: "ص 6", icons: ["topic:smart"] },
+                    { title: "الدرس الثاني: التهديدات السيبرانية المتقدمة", page: "ص 23", icons: ["topic:shield"] },
+                    { title: "الدرس الثالث: البيانات الضخمة", page: "ص 30", icons: ["topic:database"] },
+                    { title: "الدرس الرابع: البيانات الضخمة وعلاقتها بالذكاء الاصطناعي", page: "ص 37", icons: ["topic:ai"] }
+                  ]
+                },
+                {
+                  title: "الوحدة الثانية: تصميم وإنشاء مواقع الويب",
+                  page: "ص 44",
+                  lessons: [
+                    { title: "الدرس الأول: مبادئ تصميم واجهات احترافية شيقة للمواقع الإلكترونية", page: "ص 45", icons: ["topic:uiux"] },
+                    { title: "الدرس الثاني: تنسيق صفحات الويب", page: "ص 59", icons: ["/icons/css3.svg"] },
+                    { title: "الدرس الثالث: مشروعي الرقمي لمدرستي", page: "ص 68", icons: ["/icons/html5.svg", "/icons/css3.svg"] },
+                    { title: "الدرس الرابع: إنشاء موقعك الإلكتروني بمساعدة الذكاء الاصطناعي", page: "ص 79", icons: ["/icons/html5.svg", "/icons/css3.svg", "topic:ai"] }
+                  ]
+                }
+              ]
+            },
+            en: {
+              title: "2nd Preparatory",
+              sub: "الصف الثاني الإعدادي · Term 1 (2026/2027)",
+              meta: "Preparatory Stage · 2 Units · 8 Lessons",
+              desc: "Official Table of Contents index from the ICT textbook for 2nd Preparatory (First Term 2026/2027).",
+              refLabel: "Official Textbook (PDF — 93 pages)",
+              units: [
+                {
+                  title: "Unit 1: Artificial Intelligence and Protecting Our Digital Data",
+                  page: "p. 4",
+                  lessons: [
+                    { title: "Lesson 1: Smart Systems and Their Impact on Climate Change", page: "p. 6", icons: ["topic:smart"] },
+                    { title: "Lesson 2: Advanced Cyber Threats", page: "p. 23", icons: ["topic:shield"] },
+                    { title: "Lesson 3: Big Data", page: "p. 30", icons: ["topic:database"] },
+                    { title: "Lesson 4: Big Data and Its Relationship to Artificial Intelligence", page: "p. 37", icons: ["topic:ai"] }
+                  ]
+                },
+                {
+                  title: "Unit 2: Website Design and Creation",
+                  page: "p. 44",
+                  lessons: [
+                    { title: "Lesson 1: Principles of Designing Attractive, Professional Website Interfaces", page: "p. 45", icons: ["topic:uiux"] },
+                    { title: "Lesson 2: Web page Format (CSS)", page: "p. 59", icons: ["/icons/css3.svg"] },
+                    { title: "Lesson 3: My Digital Project for My School", page: "p. 68", icons: ["/icons/html5.svg", "/icons/css3.svg"] },
+                    { title: "Lesson 4: Create your website with the help of Artificial Intelligence", page: "p. 79", icons: ["/icons/html5.svg", "/icons/css3.svg", "topic:ai"] }
+                  ]
+                }
+              ]
+            }
+          },
+          prep3: {
+            icons: ["/icons/python.svg", "topic:ai", "topic:shield"],
+            refPdf: "/assets/aistudio/ICT_ARABIC_Prp3_TR1_db9c9c6d.pdf",
+            ar: {
+              title: "الصف الثالث الإعدادي",
+              sub: "3rd Preparatory · الفصل الدراسي الأول 2026/2027",
+              meta: "المرحلة الإعدادية · وحدتان · 9 دروس",
+              desc: "عناوين الفهرس الرسمية لكتاب الكمبيوتر وتكنولوجيا المعلومات والاتصالات — الصف الثالث الإعدادي (الترم الأول).",
+              refLabel: "الكتاب الرسمي (PDF — 96 صفحة)",
+              units: [
+                {
+                  title: "الوحدة الأولى: الذكاء الاصطناعي ولغات البرمجة",
+                  page: "ص 4",
+                  lessons: [
+                    { title: "الدرس الأول: التفكير الحاسوبي وحل المشكلات", page: "ص 5", icons: ["/icons/python.svg", "topic:flowchart"] },
+                    { title: "الدرس الثاني: خوارزميات الذكاء الاصطناعي", page: "ص 18", icons: ["/icons/python.svg", "topic:ai"] },
+                    { title: "الدرس الثالث: السلاسل النصية Strings والقوائم Lists في لغة Python", page: "ص 31", icons: ["/icons/python.svg"] },
+                    { title: "الدرس الرابع: الدوال ذات المعاملات في لغة Python", page: "ص 43", icons: ["/icons/python.svg"] },
+                    { title: "الدرس الخامس: معالجة أخطاء مدخلات المستخدم في لغة Python", page: "ص 53", icons: ["/icons/python.svg"] }
+                  ]
+                },
+                {
+                  title: "الوحدة الثانية: الذكاء الاصطناعي والأمن السيبراني",
+                  page: "ص 64",
+                  lessons: [
+                    { title: "الدرس الأول: التنبؤ باستخدام نموذج الذكاء الاصطناعي", page: "ص 65", icons: ["/icons/python.svg", "topic:ai"] },
+                    { title: "الدرس الثاني: الذكاء الاصطناعي وحقوق الملكية الفكرية", page: "ص 76", icons: ["topic:copyright"] },
+                    { title: "الدرس الثالث: الوعي السيبراني والألعاب الإلكترونية الخطرة", page: "ص 81", icons: ["topic:gamepad"] },
+                    { title: "الدرس الرابع: الذكاء الاصطناعي والتزييف العميق (Deepfake)", page: "ص 87", icons: ["topic:deepfake"] }
+                  ]
+                }
+              ]
+            },
+            en: {
+              title: "3rd Preparatory",
+              sub: "الصف الثالث الإعدادي · Term 1 (2026/2027)",
+              meta: "Preparatory Stage · 2 Units · 9 Lessons",
+              desc: "Official Table of Contents index from the ICT textbook for 3rd Preparatory (First Term 2026/2027).",
+              refLabel: "Official Textbook (PDF — 96 pages)",
+              units: [
+                {
+                  title: "Unit 1: Artificial Intelligence and Programming Languages",
+                  page: "p. 4",
+                  lessons: [
+                    { title: "Lesson 1: Computational Thinking and Problem Solving", page: "p. 5", icons: ["/icons/python.svg", "topic:flowchart"] },
+                    { title: "Lesson 2: Artificial Intelligence Algorithms", page: "p. 18", icons: ["/icons/python.svg", "topic:ai"] },
+                    { title: "Lesson 3: Strings and Lists in Python", page: "p. 31", icons: ["/icons/python.svg"] },
+                    { title: "Lesson 4: Functions with Parameters in Python", page: "p. 43", icons: ["/icons/python.svg"] },
+                    { title: "Lesson 5: Handling User Input Errors in Python", page: "p. 53", icons: ["/icons/python.svg"] }
+                  ]
+                },
+                {
+                  title: "Unit 2: Artificial Intelligence and Cybersecurity",
+                  page: "p. 64",
+                  lessons: [
+                    { title: "Lesson 1: Prediction Using an AI Model", page: "p. 65", icons: ["/icons/python.svg", "topic:ai"] },
+                    { title: "Lesson 2: Artificial Intelligence and Intellectual Property Rights", page: "p. 76", icons: ["topic:copyright"] },
+                    { title: "Lesson 3: Cyber Awareness and Dangerous Electronic Games", page: "p. 81", icons: ["topic:gamepad"] },
+                    { title: "Lesson 4: Artificial Intelligence and Deepfake", page: "p. 87", icons: ["topic:deepfake"] }
+                  ]
+                }
+              ]
+            }
+          },
+          sec1: {
+            icons: ["/icons/html5.svg", "/icons/css3.svg"],
+            ar: {
+              title: "الصف الأول الثانوي",
+              sub: "1st Secondary · Grade 10",
+              meta: "المرحلة الثانوية · الصف العاشر",
+              desc: "تأسيس قوي في بناء صفحات الويب باستخدام HTML و CSS والأدوات الرقمية الحديثة.",
+              modules: [
+                "بناء صفحات HTML5 منظمة بالقوائم والجداول والوسائط",
+                "تصميم وتنسيق المواقع باستخدام CSS والتجاوب مع الشاشات",
+                "مشاريع رقمية منظمة وبداية بناء معرض أعمالك"
+              ]
+            },
+            en: {
+              title: "1st Secondary",
+              sub: "الصف الأول الثانوي",
+              meta: "Secondary Stage · Grade 10",
+              desc: "Build strong foundations in web structure, styling, and practical digital tools tailored for secondary students.",
+              modules: [
+                "Clean HTML5 Pages, Lists, Tables & Media Elements",
+                "Styling Layouts With Modern CSS & Responsive Principles",
+                "Structured Digital Projects & Portfolio Foundations"
+              ]
+            }
+          },
+          sec2: {
+            icons: ["/icons/javascript.svg", "/icons/python.svg"],
+            ar: {
+              title: "الصف الثاني الثانوي",
+              sub: "2nd Secondary · Grade 11",
+              meta: "المرحلة الثانوية · الصف الحادي عشر",
+              desc: "انتقل من الصفحات الثابتة إلى البرمجة التفاعلية باستخدام JavaScript و Python وتنظيم البيانات.",
+              modules: [
+                "أساسيات JavaScript: الدوال، الأحداث والتفاعل الحي",
+                "حل المشكلات بلغة Python والتعامل مع البيانات المنظمة",
+                "بناء مشاريع ويب صغيرة متعددة الصفحات"
+              ]
+            },
+            en: {
+              title: "2nd Secondary",
+              sub: "الصف الثاني الثانوي",
+              meta: "Secondary Stage · Grade 11",
+              desc: "Move from static pages to interactive web thinking with JavaScript, Python logic, forms, and organized data management.",
+              modules: [
+                "JavaScript Fundamentals: Functions, Events & Interactivity",
+                "Python Problem Solving & Working With Structured Data",
+                "Building Responsive Multi-Page Web Mini Projects"
+              ]
+            }
+          },
+          sec3: {
+            icons: ["/icons/wordpress.svg", "/icons/excel.svg"],
+            ar: {
+              title: "الصف الثالث الثانوي",
+              sub: "3rd Secondary · Grade 12",
+              meta: "المرحلة الثانوية · الصف الثاني عشر",
+              desc: "ادمج مهارات البرمجة وبناء مواقع WordPress وبرامج الأوفيس في مشاريع عملية ومراجعات جاهزة للامتحان.",
+              modules: [
+                "مشروع متكامل لبناء موقع إلكتروني بتصميم احترافي",
+                "تحليل البيانات والعروض الاحترافية عبر Excel و PowerPoint",
+                "مراجعة شاملة وإطلاق معرض الأعمال الشخصي"
+              ]
+            },
+            en: {
+              title: "3rd Secondary",
+              sub: "الصف الثالث الثانوي",
+              meta: "Secondary Stage · Grade 12",
+              desc: "Combine coding fluency, WordPress publishing, and Office productivity into polished projects and confident exam readiness.",
+              modules: [
+                "End-to-End Website & Design Capstone Project",
+                "Data Sheets & Executive Presentations With Excel & PowerPoint",
+                "Comprehensive Revision & Personal Portfolio Launch"
+              ]
+            }
+          }
+        };
+
+        let currentLang = "ar";
+        try {
+          const saved = window.localStorage.getItem("hj_academy_lang") || window.localStorage.getItem("codesprout_lang");
+          if (saved === "ar" || saved === "en") currentLang = saved;
+        } catch (e) {}
+
+        function applyLanguage(lang) {
+          currentLang = lang === "en" ? "en" : "ar";
+          const dict = i18n[currentLang];
+          document.documentElement.lang = currentLang;
+          document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+          document.title = dict.pageTitle;
+          const descMeta = document.querySelector('meta[name="description"]');
+          if (descMeta) descMeta.setAttribute("content", dict.pageDesc);
+          const ogTitle = document.querySelector('meta[property="og:title"]');
+          if (ogTitle) ogTitle.setAttribute("content", dict.pageTitle);
+          const ogDesc = document.querySelector('meta[property="og:description"]');
+          if (ogDesc) ogDesc.setAttribute("content", dict.pageDesc);
+
+          document.querySelectorAll("[data-i18n]").forEach((el) => {
+            const key = el.getAttribute("data-i18n");
+            if (dict[key] !== undefined) el.textContent = dict[key];
+          });
+
+          document.querySelectorAll("[data-i18n-html]").forEach((el) => {
+            const key = el.getAttribute("data-i18n-html");
+            if (dict[key] !== undefined) el.innerHTML = dict[key];
+          });
+
+          document.querySelectorAll(".chev").forEach((el) => {
+            el.textContent = dict.chev;
+          });
+
+          document.querySelectorAll("[data-toggle-lang]").forEach((btn) => {
+            btn.textContent = btn.classList.contains("footer-lang-btn")
+              ? dict.toggleLong
+              : dict.toggleShort;
+            btn.setAttribute("aria-label", dict.toggleAria);
+          });
+
+          try {
+            window.localStorage.setItem("hj_academy_lang", currentLang);
+          } catch (e) {}
+        }
+
+        const backdrop = document.getElementById("modal-backdrop");
+        const content = document.getElementById("modal-content");
+        const closeBtn = document.getElementById("modal-close");
+        let lastFocused = null;
+
+        const dialog = backdrop.querySelector(".modal-dialog");
+
+        function openModal(html, onBind, opts) {
+          lastFocused = document.activeElement;
+          content.innerHTML = html;
+          dialog.classList.toggle("is-wide", Boolean(opts && opts.wide));
+          backdrop.hidden = false;
+          requestAnimationFrame(() => {
+            backdrop.classList.add("is-open");
+            closeBtn.focus();
+          });
+          document.body.style.overflow = "hidden";
+          if (typeof onBind === "function") onBind(content);
+        }
+
+        function closeModal() {
+          backdrop.classList.remove("is-open");
+          document.body.style.overflow = "";
+          window.setTimeout(() => {
+            if (!backdrop.classList.contains("is-open")) {
+              backdrop.hidden = true;
+              content.innerHTML = "";
+              dialog.classList.remove("is-wide");
+            }
+          }, 220);
+          if (lastFocused && typeof lastFocused.focus === "function") {
+            lastFocused.focus();
+          }
+        }
+
+        closeBtn.addEventListener("click", closeModal);
+        backdrop.addEventListener("click", (e) => {
+          if (e.target === backdrop) closeModal();
+        });
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "Escape" && backdrop.classList.contains("is-open")) {
+            closeModal();
+          }
+        });
+
+        const topicIconSvgs = {
+          ai: {
+            cls: "is-ai",
+            svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a3 3 0 0 0-3 3v12a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3Z"/><path d="M5 9a2 2 0 0 1 2-2h2v10H7a2 2 0 0 1-2-2Z"/><path d="M15 7h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2Z"/></svg>'
+          },
+          smart: {
+            cls: "is-ui",
+            svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/><path d="M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>'
+          },
+          shield: {
+            cls: "is-sec",
+            svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3Z"/><path d="m9 12 2 2 4-4"/></svg>'
+          },
+          database: {
+            cls: "is-data",
+            svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v6c0 1.66 3.58 3 8 3s8-1.34 8-3V6"/><path d="M4 12v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></svg>'
+          },
+          uiux: {
+            cls: "is-ui",
+            svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg>'
+          },
+          flowchart: {
+            cls: "",
+            svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3" width="8" height="4" rx="1"/><rect x="3" y="17" width="7" height="4" rx="1"/><rect x="14" y="17" width="7" height="4" rx="1"/><path d="M12 7v5M6.5 17v-5h11v5"/></svg>'
+          },
+          copyright: {
+            cls: "is-data",
+            svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M15 9.5a4 4 0 1 0 0 5"/></svg>'
+          },
+          gamepad: {
+            cls: "is-sec",
+            svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="10" rx="5"/><path d="M6 12h4M8 10v4"/><circle cx="15.5" cy="11" r="1"/><circle cx="17.5" cy="13" r="1"/></svg>'
+          },
+          deepfake: {
+            cls: "is-ai",
+            svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V6a2 2 0 0 1 2-2h2M16 4h2a2 2 0 0 1 2 2v2M20 16v2a2 2 0 0 1-2 2h-2M8 20H6a2 2 0 0 1-2-2v-2"/><circle cx="9.5" cy="10.5" r=".7"/><circle cx="14.5" cy="10.5" r=".7"/><path d="M9 15c1.5 1.2 4.5 1.2 6 0"/></svg>'
+          }
+        };
+
+        function renderIconToken(token, size) {
+          if (token.startsWith("topic:")) {
+            const meta = topicIconSvgs[token.slice(6)];
+            if (!meta) return "";
+            return `<span class="topic-icon-badge ${meta.cls}" aria-hidden="true">${meta.svg}</span>`;
+          }
+          return `<img src="${token}" alt="" width="${size}" height="${size}" />`;
+        }
+
+        function renderIconRow(list) {
+          if (!list || !list.length) return "";
+          return `<div class="modal-icons" aria-hidden="true">${list
+            .map((token) => renderIconToken(token, 30))
+            .join("")}</div>`;
+        }
+
+        function showGrade(key) {
+          const item = grades[key];
+          if (!item) return;
+          const g = item[currentLang];
+          const ctaText = currentLang === "ar" ? `انضم إلى دروس ${g.title}` : `Join ${g.title} Lessons`;
+          const bodyListHtml = Array.isArray(g.units)
+            ? `<div class="modal-units">${g.units
+                .map(
+                  (u) => `<section class="modal-unit-group">
+                    <div class="modal-unit-head">
+                      <h4 class="modal-unit-title">${u.title}</h4>
+                      <span class="lesson-page-num">${u.page}</span>
+                    </div>
+                    <ul class="modal-unit-list">${u.lessons
+                      .map(
+                        (l) => `<li class="modal-unit-row">
+                          <span class="lesson-row-icons" aria-hidden="true">${(l.icons || [])
+                            .map((ic) => renderIconToken(ic, 22))
+                            .join("")}</span>
+                          <span class="lesson-row-title">${l.title}</span>
+                          <span class="lesson-page-num">${l.page}</span>
+                        </li>`
+                      )
+                      .join("")}</ul>
+                  </section>`
+                )
+                .join("")}</div>`
+            : `<ul class="modal-list">${g.modules.map((m) => `<li>${m}</li>`).join("")}</ul>`;
+          const refHtml = item.refPdf
+            ? `<div class="modal-ref-note">
+                 <span>${g.refLabel}</span>
+                 <a class="modal-ref-link" href="${item.refPdf}" download>${currentLang === "ar" ? "تحميل المرجع" : "Download PDF"}</a>
+               </div>`
+            : "";
+          openModal(
+            `<div class="modal-body">
+               ${renderIconRow(item.icons)}
+               <p class="modal-meta">${g.meta}</p>
+               <h3 id="modal-title" class="modal-title">${g.title}</h3>
+               <p class="grade-sub-ar" style="margin-top:-6px;margin-bottom:14px;">${g.sub}</p>
+               <p class="modal-text">${g.desc}</p>
+               ${bodyListHtml}
+               ${refHtml}
+               <button type="button" class="modal-cta" id="grade-join-btn">${ctaText}</button>
+             </div>`,
+            (root) => {
+              root.querySelector("#grade-join-btn").addEventListener("click", () => {
+                showJoin(key);
+              });
+            }
+          );
+        }
+
+        function showCourse(key) {
+          const item = courses[key];
+          if (!item) return;
+          const c = item[currentLang];
+          const ctaText = currentLang === "ar" ? `ابدأ ${c.title}` : `Start ${c.title}`;
+          openModal(
+            `<img class="modal-media" src="${item.image}" alt="${item.alt}" referrerpolicy="no-referrer" />
+             <div class="modal-body">
+               ${renderIconRow(item.icons)}
+               <p class="modal-meta">${c.meta}</p>
+               <h3 id="modal-title" class="modal-title">${c.title}</h3>
+               <p class="modal-text">${c.desc}</p>
+               <ul class="modal-list">${c.modules.map((m) => `<li>${m}</li>`).join("")}</ul>
+               <button type="button" class="modal-cta" id="course-join-btn">${ctaText}</button>
+             </div>`,
+            (root) => {
+              root.querySelector("#course-join-btn").addEventListener("click", () => {
+                showJoin(key);
+              });
+            }
+          );
+        }
+
+        function showPreview() {
+          const isAr = currentLang === "ar";
+          openModal(
+            `<img class="modal-media" src="/media/card-coding-adventures.jpg" alt="Preview of HJ Academy interactive coding lesson" referrerpolicy="no-referrer" />
+             <div class="modal-body">
+               <p class="modal-meta">${isAr ? "معاينة درس تفاعلي · من 6 إلى 15 سنة" : "Interactive lesson preview · Ages 6–15"}</p>
+               <h3 id="modal-title" class="modal-title">${isAr ? "جرّب أول أوامر برمجية لك" : "Try Your First Code Blocks"}</h3>
+               <p class="modal-text">${isAr ? "اضغط على أي بلوك ملون بالأسفل لإرسال أمر ممتع إلى الروبوت داخل الحديقة!" : "Tap a colorful block below to send a playful command to the robot right inside the meadow!"}</p>
+               <div class="mini-sandbox">
+                 <div class="mini-blocks">
+                   <button type="button" class="mini-block blk-yellow" data-cmd="move">${isAr ? "تحرّك للأمام" : "Move Forward"}</button>
+                   <button type="button" class="mini-block blk-mint" data-cmd="jump">${isAr ? "اقفز واحتفل" : "Jump + Cheer"}</button>
+                   <button type="button" class="mini-block blk-purple" data-cmd="spin">${isAr ? "دُر مرتين" : "Spin Twice"}</button>
+                 </div>
+                 <div class="mini-stage" dir="ltr">
+                   <div class="mini-bot" id="mini-bot">BOT</div>
+                 </div>
+                 <p class="mini-output" id="mini-output">${isAr ? "جاهز! اختر بلوكًا لتشغيل أول أمر لك." : "Ready! Pick a block to run your first command."}</p>
+               </div>
+               <button type="button" class="modal-cta" id="preview-join-btn">${isAr ? "ابدأ التعلم مجانًا" : "Start Learning Free"}</button>
+             </div>`,
+            (root) => {
+              let x = 0;
+              const bot = root.querySelector("#mini-bot");
+              const out = root.querySelector("#mini-output");
+              root.querySelectorAll(".mini-block").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                  const cmd = btn.getAttribute("data-cmd");
+                  if (cmd === "move") {
+                    x = x >= 220 ? 0 : x + 55;
+                    bot.style.transform = `translateX(${x}px)`;
+                    out.textContent = isAr
+                      ? `bot.move(${x}px) — خطوة رائعة على التل!`
+                      : `bot.move(${x}px) — Nice step across the hill!`;
+                  } else if (cmd === "jump") {
+                    bot.style.transform = `translate(${x}px, -14px)`;
+                    out.textContent = isAr
+                      ? "bot.jump() — رائع! قفزة مذهلة!"
+                      : "bot.jump() — Woohoo! Great loop energy!";
+                    window.setTimeout(() => {
+                      bot.style.transform = `translate(${x}px, 0px)`;
+                    }, 360);
+                  } else if (cmd === "spin") {
+                    bot.style.transform = `translateX(${x}px) rotate(360deg)`;
+                    out.textContent = isAr
+                      ? "bot.spin(2) — دورة إبداعية مكتملة!"
+                      : "bot.spin(2) — Creative spin completed!";
+                    window.setTimeout(() => {
+                      bot.style.transition = "none";
+                      bot.style.transform = `translateX(${x}px) rotate(0deg)`;
+                      requestAnimationFrame(() => {
+                        bot.style.transition = "";
+                      });
+                    }, 380);
+                  }
+                });
+              });
+              root.querySelector("#preview-join-btn").addEventListener("click", () => showJoin());
+            }
+          );
+        }
+
+        function showCatalog() {
+          const isAr = currentLang === "ar";
+          openModal(
+            `<div class="modal-body">
+               <p class="modal-meta">${isAr ? "جميع المسارات التعليمية" : "All learning tracks"}</p>
+               <h3 id="modal-title" class="modal-title">${isAr ? "استكشف جميع الكورسات" : "Explore All Courses"}</h3>
+               <p class="modal-text">${isAr ? "كل مسار في HJ Academy ينمو مع الطالب خطوة بخطوة لبناء ثقة حقيقية ومشاريع عملية." : "Every HJ Academy path grows step by step, so students build real confidence and practical projects."}</p>
+               <ul class="modal-list">
+                 <li><strong>${isAr ? "بناء المواقع بـ WordPress والتصميمات" : "WordPress Website Building & Design"}</strong></li>
+                 <li><strong>${isAr ? "كورس HTML و CSS و JavaScript" : "HTML, CSS & JavaScript"}</strong></li>
+                 <li><strong>${isAr ? "أساسيات الكمبيوتر: Word و Excel و PowerPoint" : "Word, Excel & PowerPoint"}</strong></li>
+               </ul>
+               <button type="button" class="modal-cta" id="catalog-join-btn">${isAr ? "احجز حصة تجريبية مجانية" : "Claim a Free Trial Class"}</button>
+             </div>`,
+            (root) => {
+              root.querySelector("#catalog-join-btn").addEventListener("click", () => showJoin());
+            }
+          );
+        }
+
+        function showTeam() {
+          const isAr = currentLang === "ar";
+          const skills = [
+            { name: "HTML", sub: isAr ? "هيكلة صفحات الويب" : "Web structure", icon: "/icons/html5.svg" },
+            { name: "CSS", sub: isAr ? "تنسيق وتصميم الواجهات" : "UI styling & layout", icon: "/icons/css3.svg" },
+            { name: "JS", sub: isAr ? "برمجة وتفاعل الويب" : "JavaScript", icon: "/icons/javascript.svg" },
+            { name: "Python", sub: isAr ? "البرمجة وحل المشكلات" : "Coding & logic", icon: "/icons/python.svg" },
+            { name: "Vue", sub: isAr ? "تطبيقات الويب الحديثة" : "Frontend framework", icon: "/icons/vue.svg" },
+            {
+              name: "Microsoft Dynamics 365 Business Central",
+              sub: isAr ? "أنظمة تخطيط موارد المؤسسات ERP" : "Microsoft ERP",
+              icon: "/icons/dynamics365.svg",
+              wide: true
+            },
+            { name: "CCNA", sub: isAr ? "الشبكات والبنية التحتية" : "Cisco Networking", icon: "/icons/cisco.svg" },
+            { name: "MCSA", sub: isAr ? "إدارة أنظمة وخوادم Microsoft" : "Microsoft Systems", icon: "/icons/microsoft.svg" }
+          ];
+          openModal(
+            `<div class="modal-body">
+               <p class="modal-meta">HJ Academy</p>
+               <h3 id="modal-title" class="modal-title">${isAr ? "تعرّف على المدرس" : "Meet the Instructor"}</h3>
+               <p class="modal-text">${isAr ? "تتم جميع الدروس والكورسات العملية في HJ Academy بإشراف وتدريس مباشر من الأستاذ سامح إدريس." : "All lessons and hands-on courses at HJ Academy are personally taught and supervised by Sameh Edris."}</p>
+               <div class="team-grid">
+                 <div class="team-card">
+                   <div class="team-photo-frame">
+                     <img
+                       class="team-photo"
+                       src="/assets/aistudio/1755440614714_a9ea6580.jpg"
+                       alt="${isAr ? "الأستاذ سامح إدريس" : "Sameh Edris"}"
+                       loading="lazy"
+                     />
+                   </div>
+                   <div class="team-info">
+                     <p class="team-name">${isAr ? "سامح إدريس" : "Sameh Edris"}</p>
+                     <p class="team-role">${isAr ? "المؤسس والمدرس الوحيد · HJ Academy" : "Founder & Sole Instructor · HJ Academy"}</p>
+                     <p class="team-bio">${
+                       isAr
+                         ? "خبرة عملية في مجال تكنولوجيا المعلومات (IT) وأنظمة Microsoft ERP وتحديدًا Dynamics 365 Business Central، إلى جانب تدريس علوم الكمبيوتر والبرمجة وتطوير الويب لطلاب المرحلتين الإعدادية والثانوية بأسلوب مبسّط وتطبيقي."
+                         : "Hands-on experience in IT and Microsoft ERP (Dynamics 365 Business Central), combined with teaching computer science, programming, and web development to preparatory and secondary students through practical, clear lessons."
+                     }</p>
+                   </div>
+                 </div>
+               </div>
+               <div class="instructor-skills">
+                 <p class="instructor-skills-title">${isAr ? "الخبرات والتقنيات" : "Expertise & Technologies"}</p>
+                 <div class="instructor-skills-grid">
+                   ${skills
+                     .map(
+                       (sk) => `<div class="instructor-skill${sk.wide ? " is-wide" : ""}">
+                         <img src="${sk.icon}" alt="${sk.name}" loading="lazy" />
+                         <div class="instructor-skill-info">
+                           <span class="instructor-skill-name" dir="ltr">${sk.name}</span>
+                           <span class="instructor-skill-sub">${sk.sub}</span>
+                         </div>
+                       </div>`
+                     )
+                     .join("")}
+                 </div>
+               </div>
+               <button type="button" class="modal-cta" id="team-join-btn">${isAr ? "انضم إلى جلسة تجريبية" : "Join a Trial Session"}</button>
+             </div>`,
+            (root) => {
+              root.querySelector("#team-join-btn").addEventListener("click", () => showJoin());
+            },
+            { wide: true }
+          );
+        }
+
+        const PORTFOLIO_STORAGE_KEY = "hj_academy_portfolio_v1";
+
+        function escapePortfolioHtml(str) {
+          return String(str || "")
+            .replace(/&/g, "&amp;")
+            .replace(/</g, "&lt;")
+            .replace(/>/g, "&gt;")
+            .replace(/"/g, "&quot;")
+            .replace(/'/g, "&#39;");
+        }
+
+        function sanitizeProjectLink(raw) {
+          const trimmed = String(raw || "").trim();
+          if (!trimmed) return "";
+          const candidate = /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
+          try {
+            const parsed = new URL(candidate);
+            if (parsed.protocol === "http:" || parsed.protocol === "https:") {
+              return parsed.href;
+            }
+          } catch (_) {
+            return "";
+          }
+          return "";
+        }
+
+        function sanitizeImageSrc(raw) {
+          const trimmed = String(raw || "").trim();
+          if (!trimmed) return "";
+          if (/^data:image\/(png|jpeg|jpg|webp|gif);base64,/i.test(trimmed)) {
+            return trimmed;
+          }
+          try {
+            const parsed = new URL(trimmed);
+            if (parsed.protocol === "http:" || parsed.protocol === "https:") {
+              return parsed.href;
+            }
+          } catch (_) {
+            return "";
+          }
+          return "";
+        }
+
+        function loadPortfolioProjects() {
+          try {
+            const raw = window.localStorage.getItem(PORTFOLIO_STORAGE_KEY);
+            if (!raw) return [];
+            const parsed = JSON.parse(raw);
+            return Array.isArray(parsed) ? parsed : [];
+          } catch (_) {
+            return [];
+          }
+        }
+
+        function savePortfolioProjects(items) {
+          try {
+            window.localStorage.setItem(PORTFOLIO_STORAGE_KEY, JSON.stringify(items));
+            return { ok: true };
+          } catch (err) {
+            return { ok: false, quota: err && (err.name === "QuotaExceededError" || err.code === 22) };
+          }
+        }
+
+        function compressImageFile(file) {
+          return new Promise((resolve, reject) => {
+            const reader = new FileReader();
+            reader.onerror = () => reject(new Error("read_failed"));
+            reader.onload = () => {
+              const img = new Image();
+              img.onerror = () => reject(new Error("decode_failed"));
+              img.onload = () => {
+                const maxW = 960;
+                const scale = img.width > maxW ? maxW / img.width : 1;
+                const canvas = document.createElement("canvas");
+                canvas.width = Math.max(1, Math.round(img.width * scale));
+                canvas.height = Math.max(1, Math.round(img.height * scale));
+                const ctx = canvas.getContext("2d");
+                if (!ctx) {
+                  reject(new Error("canvas_failed"));
+                  return;
+                }
+                ctx.fillStyle = "#ffffff";
+                ctx.fillRect(0, 0, canvas.width, canvas.height);
+                ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+                resolve(canvas.toDataURL("image/jpeg", 0.78));
+              };
+              img.src = String(reader.result || "");
+            };
+            reader.readAsDataURL(file);
+          });
+        }
+
+        function showPortfolio(viewState) {
+          const isAr = currentLang === "ar";
+          const projects = loadPortfolioProjects();
+          const state = viewState || { showForm: false, editId: null, uploadedImage: "" };
+          const editing = state.editId ? projects.find((p) => p.id === state.editId) : null;
+          const activePreview = state.uploadedImage || (editing ? sanitizeImageSrc(editing.image) : "");
+
+          const formHtml = state.showForm
+            ? `<form class="portfolio-form" id="portfolio-form" novalidate>
+                 <p class="portfolio-form-heading">${
+                   editing
+                     ? isAr ? "تعديل المشروع" : "Edit Project"
+                     : isAr ? "إضافة مشروع جديد" : "Add New Project"
+                 }</p>
+                 <div class="form-field">
+                   <label for="pf-title">${isAr ? "عنوان المشروع (اختياري)" : "Project title (optional)"}</label>
+                   <input id="pf-title" type="text" maxlength="80" value="${escapePortfolioHtml(editing ? editing.title : "")}" placeholder="${isAr ? "مثال: موقع مدرسة النور" : "e.g. School Landing Website"}" />
+                 </div>
+                 <div class="form-field">
+                   <label for="pf-desc">${isAr ? "سطر شرح مختصر للمشروع" : "Short one-line description"}</label>
+                   <input id="pf-desc" type="text" maxlength="160" required value="${escapePortfolioHtml(editing ? editing.description : "")}" placeholder="${isAr ? "وصف بسيط في سطر واحد عمّا يقدمه المشروع" : "One short line explaining what this project does"}" />
+                 </div>
+                 <div class="form-field">
+                   <label for="pf-link">${isAr ? "رابط المشروع" : "Project link"}</label>
+                   <input id="pf-link" type="url" dir="ltr" value="${escapePortfolioHtml(editing ? editing.link : "")}" placeholder="https://example.com" />
+                 </div>
+                 <div class="form-field">
+                   <label for="pf-image-url">${isAr ? "صورة المشروع (ارفع صورة أو ضع رابط صورة)" : "Project image (upload or paste image URL)"}</label>
+                   <div class="portfolio-file-row">
+                     <label class="portfolio-upload-label" for="pf-image-file">
+                       ${isAr ? "+ رفع صورة من الجهاز" : "+ Upload Image"}
+                     </label>
+                     <input class="portfolio-file-input" id="pf-image-file" type="file" accept="image/*" />
+                   </div>
+                   <input id="pf-image-url" type="url" dir="ltr" value="${escapePortfolioHtml(
+                     editing && editing.image && !/^data:/i.test(editing.image) ? editing.image : ""
+                   )}" placeholder="https://example.com/project-cover.jpg" />
+                   <div id="pf-preview-box">${
+                     activePreview
+                       ? `<div class="portfolio-preview-wrap">
+                            <img src="${escapePortfolioHtml(activePreview)}" alt="" />
+                            <button type="button" class="portfolio-remove-img" id="pf-remove-img" aria-label="${isAr ? "إزالة الصورة" : "Remove image"}">&times;</button>
+                          </div>`
+                       : ""
+                   }</div>
+                 </div>
+                 <p class="form-error" id="pf-error" hidden></p>
+                 <div class="portfolio-form-actions">
+                   <button type="submit" class="portfolio-add-btn">${editing ? (isAr ? "حفظ التعديلات" : "Save Changes") : (isAr ? "حفظ المشروع" : "Save Project")}</button>
+                   <button type="button" class="portfolio-btn-secondary" id="pf-cancel-btn">${isAr ? "إلغاء" : "Cancel"}</button>
+                 </div>
+               </form>`
+            : "";
+
+          const cardsHtml = projects.length
+            ? `<div class="portfolio-grid">
+                 ${projects
+                   .map((item) => {
+                     const imgSrc = sanitizeImageSrc(item.image);
+                     const linkHref = sanitizeProjectLink(item.link);
+                     const titleText = escapePortfolioHtml(item.title || (isAr ? "مشروع" : "Project"));
+                     const descText = escapePortfolioHtml(item.description || "");
+                     const thumbInner = imgSrc
+                       ? `<img class="portfolio-thumb" src="${escapePortfolioHtml(imgSrc)}" alt="${titleText}" loading="lazy" referrerpolicy="no-referrer" />`
+                       : `<div class="portfolio-thumb-placeholder">${isAr ? "بدون صورة" : "No image"}</div>`;
+                     const thumbHtml = linkHref
+                       ? `<a class="portfolio-thumb-wrap" href="${escapePortfolioHtml(linkHref)}" target="_blank" rel="noopener noreferrer">${thumbInner}</a>`
+                       : `<div class="portfolio-thumb-wrap">${thumbInner}</div>`;
+                     return `<article class="portfolio-card">
+                       ${thumbHtml}
+                       <div class="portfolio-card-body">
+                         <p class="portfolio-title">${titleText}</p>
+                         ${descText ? `<p class="portfolio-desc">${descText}</p>` : ""}
+                         <div class="portfolio-card-actions">
+                           ${
+                             linkHref
+                               ? `<a class="portfolio-link" href="${escapePortfolioHtml(linkHref)}" target="_blank" rel="noopener noreferrer">${isAr ? "فتح المشروع ↗" : "View Project ↗"}</a>`
+                               : ""
+                           }
+                           <div class="portfolio-card-tools">
+                             <button type="button" class="portfolio-tool-btn" data-pf-edit="${escapePortfolioHtml(item.id)}">${isAr ? "تعديل" : "Edit"}</button>
+                             <button type="button" class="portfolio-tool-btn is-danger" data-pf-delete="${escapePortfolioHtml(item.id)}">${isAr ? "حذف" : "Delete"}</button>
+                           </div>
+                         </div>
+                       </div>
+                     </article>`;
+                   })
+                   .join("")}
+               </div>`
+            : !state.showForm
+              ? `<div class="portfolio-empty">
+                   <p class="portfolio-empty-title">${isAr ? "لم تتم إضافة مشاريع بعد" : "No projects added yet"}</p>
+                   <p class="portfolio-empty-desc">${
+                     isAr
+                       ? "أضف صور مشاريعك وروابطها مع سطر شرح مختصر لتظهر هنا مباشرة داخل معرض أعمال المدرس."
+                       : "Add screenshots, live links, and a short one-line description to showcase your projects here."
+                   }</p>
+                   <button type="button" class="portfolio-add-btn" id="pf-empty-add">${isAr ? "+ إضافة أول مشروع" : "+ Add First Project"}</button>
+                 </div>`
+              : "";
+
+          openModal(
+            `<div class="modal-body">
+               <p class="modal-meta">${isAr ? "HJ Academy · الأستاذ سامح إدريس" : "HJ Academy · Sameh Edris"}</p>
+               <div class="portfolio-header">
+                 <h3 id="modal-title" class="modal-title">${isAr ? "أعمال المدرس" : "Instructor's Work"}</h3>
+                 ${
+                   !state.showForm
+                     ? `<button type="button" class="portfolio-add-btn" id="pf-open-form">${isAr ? "+ إضافة مشروع" : "+ Add Project"}</button>`
+                     : ""
+                 }
+               </div>
+               <p class="modal-text">${
+                 isAr
+                   ? "معرض مشاريع الأستاذ سامح إدريس مع صور المشاريع وروابطها ووصف مختصر لكل مشروع."
+                   : "Project gallery by Sameh Edris featuring screenshots, links, and short descriptions."
+               }</p>
+               ${formHtml}
+               ${cardsHtml}
+               <p class="portfolio-note">${
+                 isAr
+                   ? "تُحفظ المشاريع المضافة من هنا داخل هذا المتصفح مباشرة ويمكنك تعديلها أو حذفها في أي وقت."
+                   : "Projects added here are saved in this browser and can be edited or removed anytime."
+               }</p>
+             </div>`,
+            (root) => {
+              const openFormBtn = root.querySelector("#pf-open-form");
+              if (openFormBtn) {
+                openFormBtn.addEventListener("click", () => showPortfolio({ showForm: true, editId: null, uploadedImage: "" }));
+              }
+              const emptyAddBtn = root.querySelector("#pf-empty-add");
+              if (emptyAddBtn) {
+                emptyAddBtn.addEventListener("click", () => showPortfolio({ showForm: true, editId: null, uploadedImage: "" }));
+              }
+
+              root.querySelectorAll("[data-pf-edit]").forEach((btn) => {
+                btn.addEventListener("click", () => {
+                  const id = btn.getAttribute("data-pf-edit");
+                  showPortfolio({ showForm: true, editId: id, uploadedImage: "" });
+                });
+              });
+
+              root.querySelectorAll("[data-pf-delete]").forEach((btn) => {
+                let confirmTimer = null;
+                btn.addEventListener("click", () => {
+                  const id = btn.getAttribute("data-pf-delete");
+                  if (!btn.classList.contains("is-confirming")) {
+                    btn.classList.add("is-confirming");
+                    btn.textContent = isAr ? "تأكيد؟" : "Confirm?";
+                    confirmTimer = window.setTimeout(() => {
+                      btn.classList.remove("is-confirming");
+                      btn.textContent = isAr ? "حذف" : "Delete";
+                    }, 3000);
+                    return;
+                  }
+                  if (confirmTimer) window.clearTimeout(confirmTimer);
+                  const next = loadPortfolioProjects().filter((p) => p.id !== id);
+                  savePortfolioProjects(next);
+                  showPortfolio();
+                });
+              });
+
+              const form = root.querySelector("#portfolio-form");
+              if (form) {
+                let currentImageData = state.uploadedImage || (editing && editing.image && /^data:/i.test(editing.image) ? editing.image : "");
+                const titleInput = root.querySelector("#pf-title");
+                const descInput = root.querySelector("#pf-desc");
+                const linkInput = root.querySelector("#pf-link");
+                const fileInput = root.querySelector("#pf-image-file");
+                const urlInput = root.querySelector("#pf-image-url");
+                const previewBox = root.querySelector("#pf-preview-box");
+                const errorEl = root.querySelector("#pf-error");
+                const cancelBtn = root.querySelector("#pf-cancel-btn");
+
+                function setError(msg) {
+                  if (!msg) {
+                    errorEl.hidden = true;
+                    errorEl.textContent = "";
+                  } else {
+                    errorEl.hidden = false;
+                    errorEl.textContent = msg;
+                  }
+                }
+
+                function renderPreview(src) {
+                  const safe = sanitizeImageSrc(src);
+                  if (!safe) {
+                    previewBox.innerHTML = "";
+                    return;
+                  }
+                  previewBox.innerHTML = `<div class="portfolio-preview-wrap">
+                    <img src="${escapePortfolioHtml(safe)}" alt="" />
+                    <button type="button" class="portfolio-remove-img" id="pf-remove-img" aria-label="${isAr ? "إزالة الصورة" : "Remove image"}">&times;</button>
+                  </div>`;
+                  const rm = previewBox.querySelector("#pf-remove-img");
+                  if (rm) {
+                    rm.addEventListener("click", () => {
+                      currentImageData = "";
+                      fileInput.value = "";
+                      urlInput.value = "";
+                      renderPreview("");
+                    });
+                  }
+                }
+
+                const existingRm = previewBox.querySelector("#pf-remove-img");
+                if (existingRm) {
+                  existingRm.addEventListener("click", () => {
+                    currentImageData = "";
+                    fileInput.value = "";
+                    urlInput.value = "";
+                    renderPreview("");
+                  });
+                }
+
+                fileInput.addEventListener("change", async () => {
+                  const file = fileInput.files && fileInput.files[0];
+                  if (!file) return;
+                  if (!/^image\//i.test(file.type)) {
+                    setError(isAr ? "يرجى اختيار ملف صورة صالح." : "Please select a valid image file.");
+                    return;
+                  }
+                  setError("");
+                  try {
+                    currentImageData = await compressImageFile(file);
+                    urlInput.value = "";
+                    renderPreview(currentImageData);
+                  } catch (_) {
+                    setError(isAr ? "تعذّر قراءة الصورة، جرّب صورة أخرى." : "Could not load image, please try another file.");
+                  }
+                });
+
+                urlInput.addEventListener("input", () => {
+                  if (urlInput.value.trim()) {
+                    currentImageData = "";
+                    renderPreview(urlInput.value.trim());
+                  } else if (!currentImageData) {
+                    renderPreview("");
+                  }
+                });
+
+                cancelBtn.addEventListener("click", () => showPortfolio());
+
+                form.addEventListener("submit", (e) => {
+                  e.preventDefault();
+                  const title = titleInput.value.trim();
+                  const description = descInput.value.trim();
+                  const rawLink = linkInput.value.trim();
+                  const rawImgUrl = urlInput.value.trim();
+
+                  if (!description) {
+                    setError(isAr ? "من فضلك اكتب سطر شرح مختصر للمشروع." : "Please add a short one-line description.");
+                    descInput.focus();
+                    return;
+                  }
+
+                  let link = "";
+                  if (rawLink) {
+                    link = sanitizeProjectLink(rawLink);
+                    if (!link) {
+                      setError(isAr ? "يرجى إدخال رابط موقع صحيح يبدأ بـ https://" : "Please enter a valid link starting with https://");
+                      linkInput.focus();
+                      return;
+                    }
+                  }
+
+                  let image = currentImageData;
+                  if (!image && rawImgUrl) {
+                    image = sanitizeImageSrc(rawImgUrl);
+                    if (!image) {
+                      setError(isAr ? "يرجى إدخال رابط صورة صحيح." : "Please enter a valid image URL.");
+                      urlInput.focus();
+                      return;
+                    }
+                  }
+
+                  setError("");
+                  const currentList = loadPortfolioProjects();
+                  let nextList;
+                  if (editing) {
+                    nextList = currentList.map((p) =>
+                      p.id === editing.id ? { ...p, title, description, link, image } : p
+                    );
+                  } else {
+                    const id = "p_" + Date.now() + "_" + Math.random().toString(36).slice(2, 7);
+                    nextList = [{ id, title, description, link, image }, ...currentList];
+                  }
+
+                  const result = savePortfolioProjects(nextList);
+                  if (!result.ok) {
+                    setError(
+                      result.quota
+                        ? isAr
+                          ? "مساحة التخزين في المتصفح ممتلئة. احذف مشروعًا قديمًا أو استخدم رابط صورة مباشرة."
+                          : "Browser storage is full. Remove an older project or use an image URL."
+                        : isAr
+                          ? "تعذّر حفظ المشروع."
+                          : "Could not save project."
+                    );
+                    return;
+                  }
+                  showPortfolio();
+                });
+              }
+            },
+            { wide: true }
+          );
+        }
+
+        function showJoin(presetKey) {
+          const isAr = currentLang === "ar";
+          const selected = presetKey || "wordpress";
+          const opts = [
+            {
+              label: isAr ? "الكورسات المميزة" : "Featured Courses",
+              items: [
+                { k: "wordpress", ar: "بناء المواقع باستخدام WordPress والتصميمات", en: "WordPress Website Building & Design" },
+                { k: "webdev", ar: "HTML و CSS و JavaScript", en: "HTML, CSS & JavaScript" },
+                { k: "office", ar: "أساسيات الكمبيوتر: Word و Excel و PowerPoint", en: "Computer Basics: Word, Excel & PowerPoint" }
+              ]
+            },
+            {
+              label: isAr ? "الدروس المدرسية" : "School Lessons",
+              items: [
+                { k: "prep1", ar: "الصف الأول الإعدادي", en: "1st Preparatory (Grade 7)" },
+                { k: "prep2", ar: "الصف الثاني الإعدادي", en: "2nd Preparatory (Grade 8)" },
+                { k: "prep3", ar: "الصف الثالث الإعدادي", en: "3rd Preparatory (Grade 9)" },
+                { k: "sec1", ar: "الصف الأول الثانوي", en: "1st Secondary (Grade 10)" },
+                { k: "sec2", ar: "الصف الثاني الثانوي", en: "2nd Secondary (Grade 11)" },
+                { k: "sec3", ar: "الصف الثالث الثانوي", en: "3rd Secondary (Grade 12)" }
+              ]
+            },
+            {
+              label: isAr ? "مسارات الأطفال" : "Learning Paths",
+              items: [
+                { k: "explorers", ar: "مستكشفو الكمبيوتر (الأساسيات و Office)", en: "Computer Explorers (Basics & Office)" },
+                { k: "adventures", ar: "مغامرات البرمجة باستخدام Python", en: "Coding Adventures with Python" },
+                { k: "creators", ar: "استكشاف الذكاء الاصطناعي للأطفال", en: "Exploring AI for Kids" }
+              ]
+            }
+          ];
+
+          const optionsHtml = opts
+            .map(
+              (grp) =>
+                `<optgroup label="${grp.label}">${grp.items
+                  .map(
+                    (it) =>
+                      `<option value="${it[currentLang]}" ${selected === it.k ? "selected" : ""}>${it[currentLang]}</option>`
+                  )
+                  .join("")}</optgroup>`
+            )
+            .join("");
+
+          openModal(
+            `<div class="modal-body">
+               <p class="modal-meta">${isAr ? "حصة تجريبية مجانية · بدون بطاقة بنكية" : "Free family trial · No credit card needed"}</p>
+               <h3 id="modal-title" class="modal-title">${isAr ? "انضم إلى HJ Academy" : "Join HJ Academy"}</h3>
+               <p class="modal-text">${isAr ? "احجز ورشة تمهيدية مجانية لمدة 45 دقيقة واكتشف المسار الأنسب للطالب." : "Reserve a cheerful 45-minute starter workshop and discover the best learning path for your young creator."}</p>
+               <form class="join-form" id="join-form" novalidate>
+                 <div class="form-field">
+                   <label for="parent-name">${isAr ? "اسم ولي الأمر" : "Parent or Guardian Name"}</label>
+                   <input id="parent-name" name="parentName" type="text" placeholder="${isAr ? "أحمد محمد" : "Jordan Taylor"}" required />
+                 </div>
+                 <div class="form-field">
+                   <label for="parent-email">${isAr ? "البريد الإلكتروني" : "Email Address"}</label>
+                   <input id="parent-email" name="email" type="email" dir="ltr" placeholder="name@example.com" required />
+                 </div>
+                 <div class="form-field">
+                   <label for="path-select">${isAr ? "اختر الكورس أو الصف الدراسي" : "Course or Grade Level"}</label>
+                   <select id="path-select" name="path">${optionsHtml}</select>
+                 </div>
+                 <p class="form-error" id="join-error" hidden></p>
+                 <div>
+                   <button type="submit" class="modal-cta">${isAr ? "تأكيد الحجز المجاني" : "Book Free Trial"}</button>
+                 </div>
+               </form>
+             </div>`,
+            (root) => {
+              const form = root.querySelector("#join-form");
+              const err = root.querySelector("#join-error");
+              form.addEventListener("submit", (e) => {
+                e.preventDefault();
+                const name = form.parentName.value.trim();
+                const email = form.email.value.trim();
+                const path = form.path.value;
+                if (!name) {
+                  err.textContent = isAr
+                    ? "من فضلك أدخل اسم ولي الأمر."
+                    : "Please enter a parent or guardian name.";
+                  err.hidden = false;
+                  return;
+                }
+                if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                  err.textContent = isAr
+                    ? "من فضلك أدخل بريدًا إلكترونيًا صحيحًا."
+                    : "Please enter a valid email address.";
+                  err.hidden = false;
+                  return;
+                }
+                err.hidden = true;
+                const safeName = name.replace(/[<>&"']/g, "");
+                const safeEmail = email.replace(/[<>&"']/g, "");
+                content.innerHTML = isAr
+                  ? `<div class="modal-body">
+                       <p class="modal-meta">تم حفظ مقعدك التجريبي</p>
+                       <h3 id="modal-title" class="modal-title">أهلاً بك، ${safeName}!</h3>
+                       <p class="modal-text">أرسلنا تفاصيل البداية لمسار <strong>${path}</strong> إلى البريد <strong>${safeEmail}</strong>. الأستاذ سامح إدريس يرحّب بك في HJ Academy!</p>
+                       <button type="button" class="modal-cta" id="done-btn">العودة إلى HJ Academy</button>
+                     </div>`
+                  : `<div class="modal-body">
+                       <p class="modal-meta">Trial seat saved</p>
+                       <h3 id="modal-title" class="modal-title">Welcome, ${safeName}!</h3>
+                       <p class="modal-text">We have sent starter details for <strong>${path}</strong> to <strong>${safeEmail}</strong>. Sameh Edris looks forward to building with you at HJ Academy!</p>
+                       <button type="button" class="modal-cta" id="done-btn">Back to HJ Academy</button>
+                     </div>`;
+                content.querySelector("#done-btn").addEventListener("click", closeModal);
+              });
+            }
+          );
+        }
+
+        // Event wiring
+        document.querySelectorAll("[data-toggle-lang]").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            applyLanguage(currentLang === "ar" ? "en" : "ar");
+          });
+        });
+
+        document.querySelectorAll("[data-course]").forEach((btn) => {
+          btn.addEventListener("click", () => showCourse(btn.getAttribute("data-course")));
+        });
+
+        document.querySelectorAll("[data-grade]").forEach((btn) => {
+          btn.addEventListener("click", () => showGrade(btn.getAttribute("data-grade")));
+        });
+
+        // Stage filter tabs for the 6 grade levels
+        const filterBtns = document.querySelectorAll("[data-stage-filter]");
+        const gradeCards = document.querySelectorAll("[data-stage]");
+        filterBtns.forEach((btn) => {
+          btn.addEventListener("click", () => {
+            const target = btn.getAttribute("data-stage-filter");
+            filterBtns.forEach((b) => {
+              const active = b === btn;
+              b.classList.toggle("is-active", active);
+              b.setAttribute("aria-selected", active ? "true" : "false");
+            });
+            gradeCards.forEach((card) => {
+              const stage = card.getAttribute("data-stage");
+              card.hidden = target !== "all" && stage !== target;
+            });
+          });
+        });
+
+        document.querySelectorAll("[data-open-modal]").forEach((el) => {
+          el.addEventListener("click", (e) => {
+            e.preventDefault();
+            const type = el.getAttribute("data-open-modal");
+            if (type === "join") showJoin();
+            else if (type === "preview") showPreview();
+            else if (type === "catalog") showCatalog();
+            else if (type === "team") showTeam();
+            else if (type === "portfolio") showPortfolio();
+          });
+        });
+
+        // Apply initial language (Arabic primary by default, or saved preference)
+        applyLanguage(currentLang);
+      })();
+    </script>
+  </body>
+</html>

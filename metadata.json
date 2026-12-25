@@ -1,0 +1,6 @@
+{
+  "name": "CodeSprout — Kids Coding Academy",
+  "description": "A playful illustrated landing hero for CodeSprout, a kids computer science and coding academy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
